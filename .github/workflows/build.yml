@@ -14,6 +14,18 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Usar la version correcta de wpfui
+        shell: pwsh
+        run: |
+          Remove-Item -Recurse -Force external/wpfui
+          New-Item -ItemType Directory external/wpfui | Out-Null
+          Set-Location external/wpfui
+          git init -q
+          git remote add origin https://github.com/KloBraticc/wpfui
+          git fetch --depth 1 origin 73fe7554dee6dbcb7b7c544e17908b06ca9933d7
+          git checkout FETCH_HEAD
+          Remove-Item -Recurse -Force .git
+
       - uses: actions/setup-dotnet@v4
         with:
           dotnet-version: 10.0.x
