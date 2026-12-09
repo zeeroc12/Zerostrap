@@ -1,8 +1,8 @@
 using System.Runtime.InteropServices;
 using System.Text;
-using Voidstrap.Core;
+using Zerostrap.Core;
 
-namespace Voidstrap.Platform.Linux;
+namespace Zerostrap.Platform.Linux;
 
 public readonly record struct LinuxWindowGeometry(
 	nint Window,
@@ -492,7 +492,7 @@ public static partial class LinuxWindowInterop
 					continue;
 				if (TryGetClassHint(display, window, out string name, out string className)
 					&& (name.Contains("vinegar", StringComparison.OrdinalIgnoreCase) && !name.Contains("studio", StringComparison.OrdinalIgnoreCase)
-						|| className.Contains("voidstrap", StringComparison.OrdinalIgnoreCase)))
+						|| className.Contains("zerostrap", StringComparison.OrdinalIgnoreCase)))
 					continue;
 				return title;
 			}
@@ -503,11 +503,11 @@ public static partial class LinuxWindowInterop
 		return string.Empty;
 	}
 
-	private static bool HasVoidstrapClass(nint display, nint window)
+	private static bool HasZerostrapClass(nint display, nint window)
 	{
 		return TryGetClassHint(display, window, out string name, out string className)
-			&& (name.Contains("voidstrap", StringComparison.OrdinalIgnoreCase)
-				|| className.Contains("voidstrap", StringComparison.OrdinalIgnoreCase));
+			&& (name.Contains("zerostrap", StringComparison.OrdinalIgnoreCase)
+				|| className.Contains("zerostrap", StringComparison.OrdinalIgnoreCase));
 	}
 
 	private static bool IsSoberWindow(nint display, nint window)
@@ -639,7 +639,7 @@ public static partial class LinuxWindowInterop
 					_focusAnchor = XCreateSimpleWindow(display, root, left, top, 1, 1, 0, 0, 0);
 					if (_focusAnchor == 0)
 						return false;
-					XStoreName(display, _focusAnchor, "Voidstrap");
+					XStoreName(display, _focusAnchor, "Zerostrap");
 					nint type = XInternAtom(display, "_NET_WM_WINDOW_TYPE", false);
 					nint utility = XInternAtom(display, "_NET_WM_WINDOW_TYPE_UTILITY", false);
 					if (type != 0 && utility != 0)
@@ -797,7 +797,7 @@ public static partial class LinuxWindowInterop
 		}
 	}
 
-	public static bool TryRaiseVoidstrapWindow(string title)
+	public static bool TryRaiseZerostrapWindow(string title)
 	{
 		nint display = Display;
 		if (display == 0 || string.IsNullOrWhiteSpace(title))
@@ -812,7 +812,7 @@ public static partial class LinuxWindowInterop
 
 			foreach (nint window in EnumerateClientWindows(display))
 			{
-				if (!HasVoidstrapClass(display, window) || !string.Equals(GetWindowTitle(display, window), title, StringComparison.Ordinal))
+				if (!HasZerostrapClass(display, window) || !string.Equals(GetWindowTitle(display, window), title, StringComparison.Ordinal))
 					continue;
 
 				XClientMessage message = new()
@@ -907,7 +907,7 @@ public static partial class LinuxWindowInterop
 			foreach (nint window in EnumerateClientWindows(display))
 			{
 				if (GetWindowProcessId(display, window) == processId
-					&& (!sandboxed || HasVoidstrapClass(display, window)))
+					&& (!sandboxed || HasZerostrapClass(display, window)))
 					found.Add(window);
 			}
 		}
@@ -3086,7 +3086,7 @@ public static partial class LinuxWindowInterop
 	{
 		if (_gamescopeDecorationSupport >= 0)
 			return _gamescopeDecorationSupport == 1;
-		string? forced = Environment.GetEnvironmentVariable("VOIDSTRAP_GAMESCOPE_DECORATIONS");
+		string? forced = Environment.GetEnvironmentVariable("ZEROSTRAP_GAMESCOPE_DECORATIONS");
 		bool supported;
 		if (forced is "0" or "1")
 			supported = forced == "1";
