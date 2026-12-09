@@ -1,0 +1,16 @@
+{
+  "name": "ui-tweaks",
+  "version": "1.0.5",
+  "description": "Customize the top navigation bar (dropdown, labeled buttons, or icons only).",
+  "tags": [
+    "settings",
+    "appearance",
+    "utility"
+  ],
+  "network": [],
+  "userConfig": {},
+  "library": {
+    "id": "93396286/ui-tweaks",
+    "ownerId": 93396286
+  }
+}

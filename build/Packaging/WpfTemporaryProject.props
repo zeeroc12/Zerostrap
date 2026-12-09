@@ -1,0 +1,8 @@
+<Project>
+  <PropertyGroup Condition="'$(ZerostrapLinuxPackagingRoot)' != '' And $(MSBuildProjectName.EndsWith('_wpftmp'))">
+    <ZerostrapParentProject>$([System.Text.RegularExpressions.Regex]::Replace('$(MSBuildProjectName)', '_[^_]+_wpftmp$', ''))</ZerostrapParentProject>
+    <BaseOutputPath>$(ZerostrapLinuxPackagingRoot)bin/$(ZerostrapParentProject)/</BaseOutputPath>
+    <BaseIntermediateOutputPath>$(ZerostrapLinuxPackagingRoot)obj/$(ZerostrapParentProject)/</BaseIntermediateOutputPath>
+    <MSBuildProjectExtensionsPath>$(BaseIntermediateOutputPath)</MSBuildProjectExtensionsPath>
+  </PropertyGroup>
+</Project>

@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions and help
+    url: https://github.com/zeeroc12/Zerostrap
+    about: Ask questions and get help from the community on the Zerostrap Discord server.
+  - name: Report a security problem
+    url: https://github.com/zeeroc12/Zerostrap/security/advisories/new
+    about: Report security problems privately. Do not open a public issue for them.
+  - name: Documentation
+    url: https://github.com/zeeroc12/Zerostrap
+    about: Guides and answers to common questions.

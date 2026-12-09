@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+	<upstream>
+		<remote-id type="github">zeeroc12/Zerostrap</remote-id>
+		<bugs-to>https://github.com/zeeroc12/Zerostrap/issues</bugs-to>
+	</upstream>
+</pkgmetadata>
