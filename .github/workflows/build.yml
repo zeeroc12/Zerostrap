@@ -46,7 +46,7 @@ jobs:
           if ($LASTEXITCODE -ne 0) { throw 'Publish failed.' }
           if (-not (Test-Path publish/Zerostrap.exe)) { throw 'Zerostrap.exe was not produced.' }
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: Zerostrap-win-x64
           path: publish/Zerostrap.exe
