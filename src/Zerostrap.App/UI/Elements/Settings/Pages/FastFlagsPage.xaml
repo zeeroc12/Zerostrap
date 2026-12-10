@@ -216,11 +216,22 @@
               <TextBlock Margin="0,2,0,0" FontSize="12" Text="{resources:Loc Ui_FastFlags_SwapRobloxTexturesForParticlesStuds}" TextWrapping="Wrap" Foreground="{DynamicResource TextFillColorTertiaryBrush}" />
             </StackPanel>
           </ui:CardAction>
-    <StackPanel Margin="0,12,0,0" HorizontalAlignment="Right" Orientation="Horizontal">
+    <TextBlock Name="ProfileHelpText" Margin="0,12,0,0" FontSize="12" TextWrapping="Wrap" Foreground="{DynamicResource TextFillColorTertiaryBrush}" />
+    <StackPanel Margin="0,8,0,0" HorizontalAlignment="Right" Orientation="Horizontal">
       <ComboBox Name="RecommendedProfileBox" SelectedIndex="0">
-        <ComboBoxItem Content="Balanced, Recommended" Tag="Balanced" />
-        <ComboBoxItem Content="Performance" Tag="Performance" />
-        <ComboBoxItem Content="Quality" Tag="Quality" />
+        <ComboBoxItem Name="ProfileBalancedItem" Content="Medium (recommended)" Tag="Balanced" />
+        <ComboBoxItem Name="ProfilePerformanceItem" Content="Low (best performance)" Tag="Performance" />
+        <ComboBoxItem Name="ProfileQualityItem" Content="High (best quality)" Tag="Quality" />
+      </ComboBox>
+      <ComboBox Name="FpsCapBox" Margin="8,0,0,0" SelectedIndex="0">
+        <ComboBoxItem Name="FpsKeepItem" Content="Keep my FPS limit" Tag="keep" />
+        <ComboBoxItem Content="30 FPS" Tag="30" />
+        <ComboBoxItem Content="60 FPS" Tag="60" />
+        <ComboBoxItem Content="90 FPS" Tag="90" />
+        <ComboBoxItem Content="120 FPS" Tag="120" />
+        <ComboBoxItem Content="144 FPS" Tag="144" />
+        <ComboBoxItem Content="165 FPS" Tag="165" />
+        <ComboBoxItem Content="240 FPS" Tag="240" />
       </ComboBox>
       <Button Name="CheckSystemButton" Margin="8,0,0,0" Content="{resources:Loc Ui_FastFlags_ApplyProfile}" Click="CheckSystemButton_Click" />
     </StackPanel>

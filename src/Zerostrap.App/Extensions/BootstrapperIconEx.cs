@@ -8,9 +8,14 @@ namespace Zerostrap.Extensions;
 
 internal static class BootstrapperIconEx
 {
-    public static IReadOnlyCollection<BootstrapperIcon> Selections { get; } = new BootstrapperIcon[9]
+    public static IReadOnlyCollection<BootstrapperIcon> Selections { get; } = new BootstrapperIcon[14]
     {
         BootstrapperIcon.IconZerostrap,
+        BootstrapperIcon.IconZeroRojo,
+        BootstrapperIcon.IconZeroCian,
+        BootstrapperIcon.IconZeroVerde,
+        BootstrapperIcon.IconZeroRosa,
+        BootstrapperIcon.IconZeroBlanco,
         BootstrapperIcon.Icon2022,
         BootstrapperIcon.Icon2019,
         BootstrapperIcon.Icon2017,
@@ -49,6 +54,16 @@ internal static class BootstrapperIconEx
                 }
             case BootstrapperIcon.IconZerostrap:
                 return Zerostrap.Utility.Branding.CreateDrawingIcon() ?? Zerostrap.Properties.Resources.IconZerostrap;
+            case BootstrapperIcon.IconZeroRojo:
+                return Zerostrap.Properties.Resources.IconZeroRojo;
+            case BootstrapperIcon.IconZeroCian:
+                return Zerostrap.Properties.Resources.IconZeroCian;
+            case BootstrapperIcon.IconZeroVerde:
+                return Zerostrap.Properties.Resources.IconZeroVerde;
+            case BootstrapperIcon.IconZeroRosa:
+                return Zerostrap.Properties.Resources.IconZeroRosa;
+            case BootstrapperIcon.IconZeroBlanco:
+                return Zerostrap.Properties.Resources.IconZeroBlanco;
             case BootstrapperIcon.Icon2008:
                 return Zerostrap.Properties.Resources.Icon2008;
             case BootstrapperIcon.Icon2011:

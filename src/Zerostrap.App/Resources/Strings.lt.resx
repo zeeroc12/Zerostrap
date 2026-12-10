@@ -7446,7 +7446,7 @@ Klaida: {0}</value>
     <value>UltraGray</value>
   </data>
   <data name="Enums.Theme.Zerostrap" xml:space="preserve">
-    <value>Tuščia juosta</value>
+    <value>Zerostrap</value>
   </data>
   <data name="Enums.FlagPresets.RenderingMode.OpenGL" xml:space="preserve">
     <value>OpenGL</value>

@@ -1298,7 +1298,7 @@ Es posible que algunos textos no estén traducidos al idioma elegido.</value>
     <value>Instalador de Zerostrap</value>
   </data>
   <data name="Installer.Welcome.Title" xml:space="preserve">
-    <value>Bienvenido</value>
+    <value>¡Bienvenido a Zerostrap!</value>
   </data>
   <data name="Installer.Install.Title" xml:space="preserve">
     <value>Instalar</value>
@@ -1314,16 +1314,16 @@ Es posible que algunos textos no estén traducidos al idioma elegido.</value>
     <value>Siguiente</value>
   </data>
   <data name="Installer.Welcome.MainText" xml:space="preserve">
-    <value>Gracias por descargar Zerostrap.
+    <value>¡Hola! Gracias por descargar Zerostrap, qué bueno tenerte por aquí.
 
-La instalación será rápida y sencilla, y después podrás configurar cualquier ajuste de Zerostrap.</value>
+La instalación es rápida y sencilla. Cuando termine, podrás dejar Roblox a tu gusto: más FPS, menos lag y un montón de opciones para personalizarlo. Todo es opcional, así que tú decides qué activar.</value>
     <comment>{0} and {1} are URLs</comment>
   </data>
   <data name="Installer.Welcome.NextToContinue" xml:space="preserve">
-    <value>Haga clic en "Siguiente" para continuar.</value>
+    <value>Dale clic a "Siguiente" para continuar.</value>
   </data>
   <data name="Installer.Welcome.UpdateNotice" xml:space="preserve">
-    <value>Está intentando instalar la versión {0} de Zerostrap, pero la última versión disponible es {1}. ¿Desea descargarla?</value>
+    <value>Estás intentando instalar la versión {0} de Zerostrap, pero ya existe la {1}, que es la más reciente. ¿Quieres descargarla?</value>
   </data>
   <data name="Installer.Install.Location.Title" xml:space="preserve">
     <value>Elija a dónde instalar</value>
@@ -1344,25 +1344,25 @@ La instalación será rápida y sencilla, y después podrás configurar cualquie
     <value>Icono del menú de inicio</value>
   </data>
   <data name="Installer.Completion.Text" xml:space="preserve">
-    <value>Zerostrap se ha instalado correctamente.
+    <value>¡Listo! Zerostrap se instaló correctamente.
 
-Roblox aún no se ha instalado, eso ocurrirá cuando lo inicies con Zerostrap por primera vez. Sin embargo, antes de hacer eso, es posible que desees configurar primero los ajustes de Zerostrap.
+Roblox todavía no está instalado; eso pasa la primera vez que lo abras con Zerostrap. Antes de hacerlo, si quieres, échale un vistazo a los ajustes de Zerostrap y déjalo a tu gusto.
 
-Además, evita utilizar el acceso directo «Roblox Player» para iniciar Roblox, ya que Zerostrap no se iniciará con Roblox. Si no ves Zerostrap al iniciar desde el sitio web, simplemente inicia Roblox con Zerostrap una vez desde el escritorio para solucionarlo.
+Un detalle importante: no uses el acceso directo "Roblox Player" para abrir Roblox, porque con ese Zerostrap no se ejecuta. Si no ves Zerostrap cuando abres Roblox desde la página web, abre Roblox una vez con Zerostrap desde el escritorio y se arregla.
 
-¿Qué te gustaría hacer?</value>
+¿Qué quieres hacer ahora?</value>
   </data>
   <data name="Installer.Completion.Settings.Title" xml:space="preserve">
-    <value>Configurar los ajustes de Zerostrap</value>
+    <value>Configurar Zerostrap</value>
   </data>
   <data name="Installer.Completion.Settings.Description" xml:space="preserve">
-    <value>Ajústelo con todas las características que tiene para ofrecer</value>
+    <value>Ajústalo a tu gusto con todo lo que tiene para ofrecer</value>
   </data>
   <data name="Installer.Completion.Launch.Title" xml:space="preserve">
     <value>Instalar e iniciar Roblox</value>
   </data>
   <data name="Installer.Completion.Launch.Description" xml:space="preserve">
-    <value>Te dejará en la aplicación de escritorio una vez que todo esté hecho</value>
+    <value>Cuando todo termine, te llevamos directo a la aplicación</value>
   </data>
   <data name="Uninstaller.Title" xml:space="preserve">
     <value>Desinstalar Zerostrap</value>
@@ -1508,9 +1508,9 @@ Cada persona aquí está clasificada por su aportación general.</value>
     <value>Debido a que Roblox necesita ser instalado o actualizado, Zerostrap no puede continuar.</value>
   </data>
   <data name="Installer.Install.CannotOverwrite" xml:space="preserve">
-    <value>Zerostrap ha sido instalado en esta ubicación anteriormente y todavía está presente, sin embargo el instalador no puede sobrescribir el antiguo ejecutable. 
+    <value>Zerostrap ya estuvo instalado en esta ubicación y todavía está ahí, pero el instalador no puede reemplazar el ejecutable anterior.
 
-Elimine manualmente Zerostrap.exe de la ubicación de instalación o reinicie el sistema y vuelva a intentar la instalación.</value>
+Borra Zerostrap.exe manualmente de la carpeta de instalación, o reinicia tu PC, y luego intenta instalar otra vez.</value>
   </data>
   <data name="Common.NotAvailable" xml:space="preserve">
     <value>No disponible</value>
@@ -3118,34 +3118,34 @@ Roblox se descargará cuando lo inicies por primera vez a través de Zerostrap. 
     <value>Tutorial básico</value>
   </data>
   <data name="Tutorial.Welcome" xml:space="preserve">
-    <value>¿Le gustaría omitir este tutorial básico?</value>
+    <value>¡Hola! En un minuto te enseño lo básico de Zerostrap. ¿Quieres saltarte este tutorial?</value>
   </data>
   <data name="Tutorial.Home" xml:space="preserve">
-    <value>Home muestra juegos de Roblox destacados y recomendados. Seleccione Jugar en un juego para iniciarlo.</value>
+    <value>Aquí en Inicio ves los juegos más populares y recomendados de Roblox. Dale a Jugar en el que te guste y listo.</value>
   </data>
   <data name="Tutorial.Sidebar" xml:space="preserve">
-    <value>Utilice la barra lateral para cambiar entre las páginas de configuración principales. La implementación controla cómo se inicia Roblox y la apariencia cambia la apariencia de Zerostrap.</value>
+    <value>Con la barra lateral te mueves entre las páginas principales. Despliegue controla cómo se abre Roblox, y Apariencia cambia cómo se ve Zerostrap.</value>
   </data>
   <data name="Tutorial.SidebarToggle" xml:space="preserve">
-    <value>Utilice este botón para contraer la barra lateral a íconos o expandirla para mostrar los nombres de las páginas.</value>
+    <value>Este botón encoge la barra a puros íconos, o la abre para que veas el nombre de cada página.</value>
   </data>
   <data name="Tutorial.Library" xml:space="preserve">
-    <value>La biblioteca agrupa tus juegos de Roblox guardados y jugados recientemente. Ábrelo desde el menú Páginas en la barra superior.</value>
+    <value>La biblioteca junta tus juegos guardados y los que jugaste hace poco. La abres desde el menú Páginas, en la barra de arriba.</value>
   </data>
   <data name="Tutorial.Mods" xml:space="preserve">
-    <value>Zerostrap Mods te permite explorar modificaciones de la comunidad. Utilice el menú Páginas en la barra superior para volver aquí.</value>
+    <value>Zerostrap Mods te deja explorar modificaciones hechas por la comunidad. Para volver aquí, usa el menú Páginas de la barra de arriba.</value>
   </data>
   <data name="Tutorial.RobloxVersion" xml:space="preserve">
-    <value>Abra este menú con la flecha al lado de Guardar e iniciar. Elija qué cliente de Roblox iniciar. La marca de verificación muestra su elección actual. Utilice el interruptor en la parte inferior para mover la flecha hacia la derecha.</value>
+    <value>Abre este menú con la flecha que está junto a Guardar e iniciar. Ahí eliges qué cliente de Roblox quieres abrir; la palomita marca tu elección actual. Con el interruptor de abajo puedes mover la flecha hacia la derecha.</value>
   </data>
   <data name="Tutorial.Finish" xml:space="preserve">
-    <value>Finalizar</value>
+    <value>¡Listo!</value>
   </data>
   <data name="Tutorial.BreadcrumbTitle" xml:space="preserve">
-    <value>¿Cómo vuelvo a la página anterior?</value>
+    <value>¿Cómo regreso a la página anterior?</value>
   </data>
   <data name="Tutorial.Breadcrumb" xml:space="preserve">
-    <value>La barra de título muestra la página principal y la página en la que se encuentra. Seleccione el nombre del padre para volver a él.</value>
+    <value>La barra de título te muestra la página principal y en la que estás ahora. Toca el nombre de la página principal para regresar a ella.</value>
   </data>
   <data name="Ui.Main.ToggleSidebar" xml:space="preserve">
     <value>Contraer o expandir la barra lateral</value>
@@ -7434,7 +7434,7 @@ Error: {0}</value>
     <value>Ultragris</value>
   </data>
   <data name="Enums.Theme.Zerostrap" xml:space="preserve">
-    <value>correa del vacío</value>
+    <value>Zerostrap</value>
   </data>
   <data name="Menu.Shortcuts.General.Title" xml:space="preserve">
     <value>generales</value>

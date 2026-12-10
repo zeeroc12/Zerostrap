@@ -7440,7 +7440,7 @@ Zerostrap 无法写入桌面文件夹。</value>
     <value>超灰</value>
   </data>
   <data name="Enums.Theme.Zerostrap" xml:space="preserve">
-    <value>虚空带</value>
+    <value>Zerostrap</value>
   </data>
   <data name="Enums.FlagPresets.RenderingMode.OpenGL" xml:space="preserve">
     <value>OpenGL</value>

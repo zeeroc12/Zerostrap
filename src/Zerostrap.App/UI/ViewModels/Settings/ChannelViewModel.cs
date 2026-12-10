@@ -247,13 +247,13 @@ public partial class ChannelViewModel : INotifyPropertyChanged, IDisposable
 
     public string EfficiencyModeDescription =>
         Zerostrap.Utility.Platform.UsesLinuxHost
-            ? "Gives Roblox the smallest CPU share while another app is active. This helps battery life and background apps but lowers Roblox performance while it is unfocused."
-            : "Runs Roblox in Windows efficiency mode. This lowers its priority and power use, which helps battery life and background play but reduces performance in game";
+            ? Tr.T("Gives Roblox the smallest CPU share while another app is active. This helps battery life and background apps but lowers Roblox performance while it is unfocused.")
+            : Tr.T("Runs Roblox in Windows efficiency mode. This lowers its priority and power use, which helps battery life and background play but reduces performance in game");
 
     public string RobloxPriorityDescription =>
         Zerostrap.Utility.Platform.UsesLinuxHost
-            ? "Choose how much CPU share Roblox gets compared to your other apps. High and Above Normal stay applied while Roblox is unfocused, background efficiency settings only lower Normal and below. Realtime is intentionally unavailable."
-            : "Choose a safe Windows scheduling priority for Roblox. High and Above Normal stay applied while Roblox is unfocused, background efficiency settings only lower Normal and below. Realtime is intentionally unavailable.";
+            ? Tr.T("Choose how much CPU share Roblox gets compared to your other apps. High and Above Normal stay applied while Roblox is unfocused, background efficiency settings only lower Normal and below. Realtime is intentionally unavailable.")
+            : Tr.T("Choose a safe Windows scheduling priority for Roblox. High and Above Normal stay applied while Roblox is unfocused, background efficiency settings only lower Normal and below. Realtime is intentionally unavailable.");
 
     public bool RobloxEfficiencyMode
     {
@@ -313,7 +313,7 @@ public partial class ChannelViewModel : INotifyPropertyChanged, IDisposable
     public string MemoryMaximumText => RobloxMemoryLimit.Format(RobloxMemoryLimit.MaximumMb);
 
     public string MemoryFreeText =>
-        "You have " + RobloxMemoryLimit.Format(RobloxMemoryLimit.SystemMemory().AvailableMb) + " free to allocate.";
+        string.Format(Tr.T("You have {0} free to allocate."), RobloxMemoryLimit.Format(RobloxMemoryLimit.SystemMemory().AvailableMb));
 
     public void RefreshMemoryLimit()
     {
@@ -659,7 +659,7 @@ public partial class ChannelViewModel : INotifyPropertyChanged, IDisposable
         }
     }
 
-    private const string LaunchWithoutZerostrapWarning =
+    private static string LaunchWithoutZerostrapWarning => Tr.T(
         "Roblox will open straight from your browser, without Zerostrap starting first. Launching from Zerostrap still updates Roblox and applies your mods, then Zerostrap closes as soon as Roblox starts.\n\n"
         + "These stop working:\n"
         + "•  Overlays, including the FPS counter, crosshair, classic topbar and homepage background\n"
@@ -675,7 +675,7 @@ public partial class ChannelViewModel : INotifyPropertyChanged, IDisposable
         + "•  Relaunching after a startup crash, and install compression\n"
         + "•  The Zerostrap launch screen\n\n"
         + "Your FastFlags and mods keep working as they were at your last launch through Zerostrap. New changes to them only apply after you launch through Zerostrap again.\n\n"
-        + "Turn this on?";
+        + "Turn this on?");
 
     public bool LaunchWithoutZerostrap
     {
@@ -728,7 +728,7 @@ public partial class ChannelViewModel : INotifyPropertyChanged, IDisposable
                 )
             )
                 Frontend.ShowMessageBox(
-                    "Roblox is not installed yet. Launch it once through Zerostrap, after that it opens without Zerostrap.",
+                    Tr.T("Roblox is not installed yet. Launch it once through Zerostrap, after that it opens without Zerostrap."),
                     MessageBoxImage.Information
                 );
             return;
@@ -738,7 +738,7 @@ public partial class ChannelViewModel : INotifyPropertyChanged, IDisposable
         WindowsRegistry.RegisterPlayer();
         if (enabled && WindowsRegistry.DirectPlayerExecutable() == null)
             Frontend.ShowMessageBox(
-                "Roblox is not installed yet. Launch it once through Zerostrap, after that it opens without Zerostrap.",
+                Tr.T("Roblox is not installed yet. Launch it once through Zerostrap, after that it opens without Zerostrap."),
                 MessageBoxImage.Information
             );
     }
@@ -805,8 +805,8 @@ public partial class ChannelViewModel : INotifyPropertyChanged, IDisposable
         {
             cancelled = true;
             outcome = compress
-                ? "Compression was cancelled, Roblox stays uncompressed."
-                : "Unpacking was cancelled, the rest unpacks when you launch Roblox.";
+                ? Tr.T("Compression was cancelled, Roblox stays uncompressed.")
+                : Tr.T("Unpacking was cancelled, the rest unpacks when you launch Roblox.");
         }
         catch (Exception ex)
         {
@@ -863,7 +863,7 @@ public partial class ChannelViewModel : INotifyPropertyChanged, IDisposable
             .ToList();
         if (compressed.Count > 0)
             return "Compressed: " + string.Join(", ", compressed) + ". Each one unpacks automatically when you launch it.";
-        return compress ? "Nothing to compress right now. Roblox gets compressed after it closes." : "Roblox is fully unpacked.";
+        return compress ? Tr.T("Nothing to compress right now. Roblox gets compressed after it closes.") : Tr.T("Roblox is fully unpacked.");
     }
 
     public string ViewChannel
@@ -1039,7 +1039,7 @@ public partial class ChannelViewModel : INotifyPropertyChanged, IDisposable
             App.Settings.Save();
             App.Logger.WriteLine(
                 "ChannelViewModel::ForceRobloxReinstallation",
-                value ? "Roblox will be reinstalled on the next launch" : "Reinstall on next launch cancelled"
+                value ? Tr.T("Roblox will be reinstalled on the next launch") : Tr.T("Reinstall on next launch cancelled")
             );
             OnPropertyChanged(nameof(ForceRobloxReinstallation));
         }
@@ -1652,7 +1652,7 @@ public partial class ChannelViewModel : INotifyPropertyChanged, IDisposable
         CancellationToken token = _loadChannelCts.Token;
         ShowLoadingError = false;
         ChannelDeployInfo = null;
-        ChannelInfoLoadingText = "Fetching latest deploy info, please wait...";
+        ChannelInfoLoadingText = Tr.T("Fetching latest deploy info, please wait...");
         ShowChannelWarning = false;
         try
         {
@@ -1673,8 +1673,8 @@ public partial class ChannelViewModel : INotifyPropertyChanged, IDisposable
                 ShowLoadingError = true;
                 ChannelInfoLoadingText =
                     ex2 is HttpRequestException requestError && Deployment.BadChannelCodes.Contains(requestError.StatusCode)
-                        ? "The channel is unavailable or private. Please change the channel or try again later.\nError: " + ex2.Message
-                        : "Roblox deployment services could not be reached. Please check your connection and try again.\nError: "
+                        ? Tr.T("The channel is unavailable or private. Please change the channel or try again later.\nError: ") + ex2.Message
+                        : Tr.T("Roblox deployment services could not be reached. Please check your connection and try again.\nError: ")
                             + ex2.Message;
             }
         }

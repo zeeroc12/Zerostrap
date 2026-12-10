@@ -113,6 +113,7 @@ public partial class FastFlagsPage : UiPage
     {
         SetupViewModel();
         InitializeComponent();
+        LocalizeProfileControls();
         base.Loaded += LoadFlagsOnLoaded;
         base.Loaded += StartWaterPreview;
         base.Loaded += RestartNvidiaWarning;
@@ -422,6 +423,17 @@ public partial class FastFlagsPage : UiPage
         e.Handled = !uint.TryParse(e.Text, out var _);
     }
 
+    private void LocalizeProfileControls()
+    {
+        ProfileBalancedItem.Content = Zerostrap.Utility.Tr.T("Medium (recommended)");
+        ProfilePerformanceItem.Content = Zerostrap.Utility.Tr.T("Low (best performance)");
+        ProfileQualityItem.Content = Zerostrap.Utility.Tr.T("High (best quality)");
+        FpsKeepItem.Content = Zerostrap.Utility.Tr.T("Keep my FPS limit");
+        ProfileHelpText.Text = Zerostrap.Utility.Tr.T(
+            "Pick a mode and press Apply. Low gives you the most FPS and the least lag, Medium balances looks and speed (default), High favors quality. Roblox only accepts a short list of official flags, so each mode also sets the in-game graphics quality for you. You can change everything later."
+        );
+    }
+
     private void CheckSystemButton_Click(object sender, RoutedEventArgs e)
     {
         CheckSystemButton.IsEnabled = false;
@@ -432,7 +444,7 @@ public partial class FastFlagsPage : UiPage
         catch (Exception ex)
         {
             App.Logger.WriteException("FastFlagsPage::ApplyRecommended", ex);
-            Frontend.ShowMessageBox("The recommended flags could not be applied: " + ex.Message, MessageBoxImage.Hand);
+            Frontend.ShowMessageBox(Zerostrap.Utility.Tr.T("The recommended flags could not be applied: ") + ex.Message, MessageBoxImage.Hand);
         }
         finally
         {
@@ -464,24 +476,67 @@ public partial class FastFlagsPage : UiPage
                 ["FIntDebugForceMSAASamples"] = "4",
             },
         };
-
-        if (!profiles.TryGetValue(profile, out Dictionary<string, string>? flags))
+        Dictionary<string, int> qualityLevels = new Dictionary<string, int>(StringComparer.Ordinal)
         {
-            Frontend.ShowMessageBox("Choose a recommended profile first.", MessageBoxImage.Warning);
+            ["Performance"] = 1,
+            ["Balanced"] = 5,
+            ["Quality"] = 9,
+        };
+
+        if (!profiles.TryGetValue(profile, out Dictionary<string, string>? flags) || !qualityLevels.TryGetValue(profile, out int qualityLevel))
+        {
+            Frontend.ShowMessageBox(Zerostrap.Utility.Tr.T("Choose a recommended profile first."), MessageBoxImage.Warning);
             return;
         }
 
+        // Roblox solo acepta los FastFlags de su lista oficial; los demás se omiten sin dar error.
+        int appliedFlags = 0;
         foreach (KeyValuePair<string, string> flag in flags)
         {
             if (!RobloxFastFlagAllowlist.IsAllowed(flag.Key))
-                throw new InvalidOperationException(flag.Key + " is not on Roblox's FastFlag allowlist.");
+                continue;
             App.FastFlags.SetValue(flag.Key, flag.Value);
+            appliedFlags++;
         }
         App.FastFlags.Save();
-        Frontend.ShowMessageBox(
-            profile + " profile applied. " + flags.Count + " Roblox allowlisted flags were updated.\nYour other flags were left unchanged.",
-            MessageBoxImage.Asterisk
-        );
+
+        // Ajustes propios del juego (los mismos que se editan en la página Global).
+        bool gameSettingsChanged = App.GlobalSettings.SetInt("SavedQualityLevel", qualityLevel);
+        string fpsTag = (FpsCapBox.SelectedItem as ComboBoxItem)?.Tag?.ToString() ?? "keep";
+        int fpsCap = 0;
+        if (fpsTag != "keep" && int.TryParse(fpsTag, out fpsCap) && fpsCap > 0)
+        {
+            gameSettingsChanged |= App.GlobalSettings.SetInt("FramerateCap", fpsCap);
+        }
+        if (gameSettingsChanged)
+        {
+            App.GlobalSettings.Save();
+        }
+
+        string modeName = profile switch
+        {
+            "Performance" => Zerostrap.Utility.Tr.T("Low (best performance)"),
+            "Quality" => Zerostrap.Utility.Tr.T("High (best quality)"),
+            _ => Zerostrap.Utility.Tr.T("Medium (recommended)"),
+        };
+        System.Text.StringBuilder message = new System.Text.StringBuilder();
+        message.AppendLine(string.Format(Zerostrap.Utility.Tr.T("{0} mode applied."), modeName));
+        message.AppendLine();
+        if (gameSettingsChanged)
+        {
+            message.AppendLine("•  " + string.Format(Zerostrap.Utility.Tr.T("Roblox graphics quality: level {0}"), qualityLevel));
+            if (fpsCap > 0)
+                message.AppendLine("•  " + string.Format(Zerostrap.Utility.Tr.T("FPS limit: {0} FPS"), fpsCap));
+        }
+        else
+        {
+            message.AppendLine(Zerostrap.Utility.Tr.T("Open Roblox once so Zerostrap can adjust the in-game graphics settings."));
+        }
+        if (appliedFlags > 0)
+            message.AppendLine("•  " + string.Format(Zerostrap.Utility.Tr.T("Textures and anti-aliasing: {0} flags updated"), appliedFlags));
+        message.AppendLine();
+        message.Append(Zerostrap.Utility.Tr.T("Your other settings were left unchanged. You can change any of this later."));
+        Frontend.ShowMessageBox(message.ToString(), MessageBoxImage.Asterisk);
     }
 
     [GeneratedRegex(

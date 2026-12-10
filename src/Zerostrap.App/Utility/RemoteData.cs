@@ -10,7 +10,7 @@ namespace Zerostrap.Utility;
 
 internal static class RemoteData
 {
-    public const string BaseUrl = "https://raw.githubusercontent.com/zeeroc12/Zerostrap-Resources/main";
+    public const string BaseUrl = "https://raw.githubusercontent.com/KloBraticc/Voidstrap-Resources/main";
 
     private const string ServerLocationsUrl = "https://raw.githubusercontent.com/zeeroc12/Zerostrap/main/assets/Datacenters/ServerFetch.json";
 

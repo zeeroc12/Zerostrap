@@ -7407,7 +7407,7 @@ Kesalahan: {0}</value>
     <value>UltraAbu-abu</value>
   </data>
   <data name="Enums.Theme.Zerostrap" xml:space="preserve">
-    <value>tali kekosongan</value>
+    <value>Zerostrap</value>
   </data>
   <data name="Menu.Appearance.Bootstrapper.Title" xml:space="preserve">
     <value>bootstrap</value>

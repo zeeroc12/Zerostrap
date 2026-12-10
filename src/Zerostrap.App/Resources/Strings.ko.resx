@@ -7452,7 +7452,7 @@ Zerostrap이 바탕 화면 폴더에 쓸 수 없습니다.</value>
     <value>울트라그레이</value>
   </data>
   <data name="Enums.Theme.Zerostrap" xml:space="preserve">
-    <value>보이드스트랩</value>
+    <value>Zerostrap</value>
   </data>
   <data name="Enums.FlagPresets.RenderingMode.OpenGL" xml:space="preserve">
     <value>OpenGL</value>

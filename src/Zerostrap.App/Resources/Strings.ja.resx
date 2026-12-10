@@ -7446,7 +7446,7 @@ Zerostrap がデスクトップ フォルダーに書き込めませんでした
     <value>ウルトラグレー</value>
   </data>
   <data name="Enums.Theme.Zerostrap" xml:space="preserve">
-    <value>ヴォイドストラップ</value>
+    <value>Zerostrap</value>
   </data>
   <data name="Enums.FlagPresets.RenderingMode.OpenGL" xml:space="preserve">
     <value>OpenGL</value>

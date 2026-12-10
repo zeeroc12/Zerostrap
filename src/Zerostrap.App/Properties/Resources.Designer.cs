@@ -215,5 +215,65 @@ namespace Zerostrap.Properties
             }
         }
 
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Icon similar to (Icon).
+        /// </summary>
+        internal static System.Drawing.Icon IconZeroRojo
+        {
+            get
+            {
+                object obj = ResourceManager.GetObject("IconZeroRojo", resourceCulture);
+                return ((System.Drawing.Icon)(obj));
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Icon similar to (Icon).
+        /// </summary>
+        internal static System.Drawing.Icon IconZeroCian
+        {
+            get
+            {
+                object obj = ResourceManager.GetObject("IconZeroCian", resourceCulture);
+                return ((System.Drawing.Icon)(obj));
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Icon similar to (Icon).
+        /// </summary>
+        internal static System.Drawing.Icon IconZeroVerde
+        {
+            get
+            {
+                object obj = ResourceManager.GetObject("IconZeroVerde", resourceCulture);
+                return ((System.Drawing.Icon)(obj));
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Icon similar to (Icon).
+        /// </summary>
+        internal static System.Drawing.Icon IconZeroRosa
+        {
+            get
+            {
+                object obj = ResourceManager.GetObject("IconZeroRosa", resourceCulture);
+                return ((System.Drawing.Icon)(obj));
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Icon similar to (Icon).
+        /// </summary>
+        internal static System.Drawing.Icon IconZeroBlanco
+        {
+            get
+            {
+                object obj = ResourceManager.GetObject("IconZeroBlanco", resourceCulture);
+                return ((System.Drawing.Icon)(obj));
+            }
+        }
+
     }
 }

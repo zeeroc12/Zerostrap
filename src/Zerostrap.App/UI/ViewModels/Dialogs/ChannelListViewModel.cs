@@ -14,7 +14,7 @@ namespace Zerostrap.UI.ViewModels.Dialogs
         private static readonly string[] ChannelsJsonUrls =
         {
             "https://raw.githubusercontent.com/SCR00M/gsagsssssssagdsgadgsgds/refs/heads/main/Channels.json",
-            "https://raw.githubusercontent.com/zeeroc12/Zerostrap-Roblox-Channels/main/Channels.json",
+            "https://raw.githubusercontent.com/KloBraticc/Voidstrap-Roblox-Channels/main/Channels.json",
         };
 
         private static readonly HttpClient _channelsClient = Zerostrap.Utility.VpnHttpClient.Create();

@@ -93,9 +93,9 @@ namespace Zerostrap.Utility
 
         public const ushort DefaultPort = 53640;
 
-        public const string DefaultBaseUrl = "https://github.com/Orc-Archive/Orc-Zerostrap/releases/tag/v1/";
+        public const string DefaultBaseUrl = "https://github.com/Orc-Archive/Orc-Voidstrap/releases/tag/v1/";
 
-        public const string LegacyDefaultBaseUrl = "https://github.com/zerostrap/RobloxClients/raw/main/";
+        public const string LegacyDefaultBaseUrl = "https://github.com/voidstrap/RobloxClients/raw/main/";
 
         public const string WebServerExe = "ZerostrapClient.WebServer.exe";
 

@@ -18,7 +18,7 @@ public sealed class VideoEmbed
 
     public int StartSeconds { get; }
 
-    public const string VirtualOrigin = "https://zerostrap.video";
+    public const string VirtualOrigin = "https://voidstrap.video";
 
     public string EmbedUrl
     {

@@ -21,5 +21,15 @@ public enum BootstrapperIcon
     [EnumName(StaticName = "2022")]
     Icon2022,
     [EnumName(FromTranslation = "Common.Custom")]
-    IconCustom
+    IconCustom,
+    [EnumName(StaticName = "Rojo")]
+    IconZeroRojo,
+    [EnumName(StaticName = "Cian")]
+    IconZeroCian,
+    [EnumName(StaticName = "Verde")]
+    IconZeroVerde,
+    [EnumName(StaticName = "Rosa")]
+    IconZeroRosa,
+    [EnumName(StaticName = "Blanco")]
+    IconZeroBlanco
 }

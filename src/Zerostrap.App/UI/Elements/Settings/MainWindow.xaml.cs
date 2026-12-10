@@ -5956,7 +5956,7 @@ public partial class MainWindow : WpfUiWindow, INavigationWindow
                             Label = Zerostrap.Utility.RpcText.Mark("Get") + " " + Zerostrap.Utility.Branding.Name,
                             Url = App.ProjectDownloadLink,
                         },
-                        new DiscordRPC.Button { Label = "Join the Discord", Url = "https://github.com/zeeroc12/Zerostrap" },
+                        new DiscordRPC.Button { Label = "Join the Discord", Url = "https://discord.gg/8Jhy6QMpuF" },
                     };
             if (
                 !_discordClient.SetPresenceSafe(

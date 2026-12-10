@@ -7449,7 +7449,7 @@ Zerostrap نتوانست در پوشهٔ دسکتاپ بنویسد.</value>
     <value>فوق خاکستری</value>
   </data>
   <data name="Enums.Theme.Zerostrap" xml:space="preserve">
-    <value>نوار خالی</value>
+    <value>Zerostrap</value>
   </data>
   <data name="Enums.FlagPresets.RenderingMode.OpenGL" xml:space="preserve">
     <value>OpenGL</value>

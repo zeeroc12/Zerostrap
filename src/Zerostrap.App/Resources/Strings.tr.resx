@@ -7440,7 +7440,7 @@ Hata: {0}</value>
     <value>UltraGri</value>
   </data>
   <data name="Enums.Theme.Zerostrap" xml:space="preserve">
-    <value>Boşluk şeridi</value>
+    <value>Zerostrap</value>
   </data>
   <data name="Menu.Appearance.Bootstrapper.Title" xml:space="preserve">
     <value>Önyükleyici</value>

@@ -214,7 +214,7 @@ public partial class AppearancePage : UiPage
 
     private static async Task DownloadCustomThemeAsync()
     {
-        string requestUri = "https://raw.githubusercontent.com/zeeroc12/ZerostrapCustomThemes/main/Custom.xaml";
+        string requestUri = "https://raw.githubusercontent.com/KloBraticc/VoidstrapCustomThemes/main/Custom.xaml";
         string destinationPath = Paths.CustomThemeXaml;
         try
         {

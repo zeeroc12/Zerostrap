@@ -21,7 +21,12 @@ public class ExtractIconsTask : BoolBaseTask
         ["Icon2022.ico"] = BootstrapperIcon.Icon2022,
         ["IconZerostrap.ico"] = BootstrapperIcon.IconZerostrap,
         ["IconEarly2015.ico"] = BootstrapperIcon.IconEarly2015,
-        ["IconLate2015.ico"] = BootstrapperIcon.IconLate2015
+        ["IconLate2015.ico"] = BootstrapperIcon.IconLate2015,
+        ["IconZeroRojo.ico"] = BootstrapperIcon.IconZeroRojo,
+        ["IconZeroCian.ico"] = BootstrapperIcon.IconZeroCian,
+        ["IconZeroVerde.ico"] = BootstrapperIcon.IconZeroVerde,
+        ["IconZeroRosa.ico"] = BootstrapperIcon.IconZeroRosa,
+        ["IconZeroBlanco.ico"] = BootstrapperIcon.IconZeroBlanco
     };
 
     private static string IconsPath => Path.Combine(Paths.Base, Strings.Paths_Icons);

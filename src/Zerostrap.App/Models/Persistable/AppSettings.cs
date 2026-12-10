@@ -69,7 +69,7 @@ namespace Zerostrap.Models.Persistable
         public string BootstrapperTitle { get; set; } = App.ProjectName;
         public string BootstrapperIconCustomLocation { get; set; } = "";
         public List<string> RecentCustomIcons { get; set; } = [];
-        public Theme Theme2 { get; set; } = Theme.Dark;
+        public Theme Theme2 { get; set; } = Theme.Zerostrap;
         public string? CustomAccentColor { get; set; }
         public string? CustomAccentGradient { get; set; }
         public Dictionary<string, Models.SettingTasks.ShortcutAppearance> ShortcutAppearances { get; set; } = new();

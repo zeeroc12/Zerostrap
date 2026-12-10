@@ -7443,7 +7443,7 @@ Zerostrap เขียนลงในโฟลเดอร์เดสก์ท�
     <value>อัลตราเกรย์</value>
   </data>
   <data name="Enums.Theme.Zerostrap" xml:space="preserve">
-    <value>วอยด์สแตรป</value>
+    <value>Zerostrap</value>
   </data>
   <data name="Menu.Appearance.Bootstrapper.Title" xml:space="preserve">
     <value>บูทสแตรปเปอร์</value>

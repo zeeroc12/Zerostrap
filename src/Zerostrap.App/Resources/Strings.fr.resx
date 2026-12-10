@@ -7388,7 +7388,7 @@ Erreur : {0}</value>
     <value>Orange</value>
   </data>
   <data name="Enums.Theme.Zerostrap" xml:space="preserve">
-    <value>Sangle du Vide</value>
+    <value>Zerostrap</value>
   </data>
   <data name="Menu.About.Contributors.Code" xml:space="preserve">
     <value>Coder</value>

@@ -154,4 +154,19 @@
   <data name="IconLate2015" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\IconLate2015.ico;System.Drawing.Icon, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
+  <data name="IconZeroRojo" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\IconZeroRojo.ico;System.Drawing.Icon, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="IconZeroCian" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\IconZeroCian.ico;System.Drawing.Icon, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="IconZeroVerde" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\IconZeroVerde.ico;System.Drawing.Icon, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="IconZeroRosa" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\IconZeroRosa.ico;System.Drawing.Icon, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="IconZeroBlanco" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\IconZeroBlanco.ico;System.Drawing.Icon, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
 </root>

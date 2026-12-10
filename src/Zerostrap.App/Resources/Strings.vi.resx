@@ -7443,7 +7443,7 @@ Lỗi: {0}</value>
     <value>siêu xám</value>
   </data>
   <data name="Enums.Theme.Zerostrap" xml:space="preserve">
-    <value>Voidtrap</value>
+    <value>Zerostrap</value>
   </data>
   <data name="Enums.FlagPresets.RenderingMode.OpenGL" xml:space="preserve">
     <value>OpenGL</value>

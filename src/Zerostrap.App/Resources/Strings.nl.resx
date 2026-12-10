@@ -7410,7 +7410,7 @@ Fout: {0}</value>
     <value>UltraGray</value>
   </data>
   <data name="Enums.Theme.Zerostrap" xml:space="preserve">
-    <value>Leegteband</value>
+    <value>Zerostrap</value>
   </data>
   <data name="Menu.About.Contributors.Code" xml:space="preserve">
     <value>Codeer</value>

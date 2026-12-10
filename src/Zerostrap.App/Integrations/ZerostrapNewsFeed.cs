@@ -5,8 +5,8 @@ namespace Zerostrap.Integrations;
 
 internal static class ZerostrapNewsFeed
 {
-    private const string ApiUrl = "https://api.github.com/repos/zeeroc12/ZerostrapNews-/contents/feed.json?ref=main";
-    private const string RawUrl = "https://raw.githubusercontent.com/zeeroc12/ZerostrapNews-/main/feed.json";
+    private const string ApiUrl = "https://api.github.com/repos/KloBraticc/VoidstrapNews-/contents/feed.json?ref=main";
+    private const string RawUrl = "https://raw.githubusercontent.com/KloBraticc/VoidstrapNews-/main/feed.json";
     private const int MaxFeedBytes = 2 * 1024 * 1024;
     private const int MaxPosts = 500;
     private const int MaxSeenPosts = 600;
