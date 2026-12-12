@@ -1,0 +1,41 @@
+﻿<Project>
+
+	<PropertyGroup>
+		<ZerostrapVersion>2.0.1.0</ZerostrapVersion>
+	</PropertyGroup>
+
+	<PropertyGroup>
+		<RunAnalyzersDuringBuild>false</RunAnalyzersDuringBuild>
+	</PropertyGroup>
+
+	<PropertyGroup Condition="$(MSBuildProjectName.EndsWith('_wpftmp'))">
+		<ProduceOnlyReferenceAssembly>true</ProduceOnlyReferenceAssembly>
+		<DebugType>none</DebugType>
+		<DebugSymbols>false</DebugSymbols>
+		<GenerateDocumentationFile>false</GenerateDocumentationFile>
+	</PropertyGroup>
+
+	<PropertyGroup Condition="'$(ZerostrapLinuxPackagingRoot)' != ''">
+		<BaseOutputPath>$(ZerostrapLinuxPackagingRoot)bin/$(MSBuildProjectName)/</BaseOutputPath>
+		<BaseIntermediateOutputPath>$(ZerostrapLinuxPackagingRoot)obj/$(MSBuildProjectName)/</BaseIntermediateOutputPath>
+		<DefaultItemExcludes>$(DefaultItemExcludes);bin/**;bin-*/**;bin-cross/**;obj/**;obj-*/**</DefaultItemExcludes>
+	</PropertyGroup>
+
+	<PropertyGroup Condition="'$(ZerostrapLinuxPackagingRoot)' != '' And $(MSBuildProjectName.StartsWith('Zerostrap.Cross'))">
+		<BaseOutputPath>$(ZerostrapLinuxPackagingRoot)bin/Zerostrap.Cross/</BaseOutputPath>
+		<BaseIntermediateOutputPath>$(ZerostrapLinuxPackagingRoot)obj/Zerostrap.Cross/</BaseIntermediateOutputPath>
+	</PropertyGroup>
+
+	<PropertyGroup Condition="$(RuntimeIdentifier.StartsWith('freebsd')) And !$([MSBuild]::IsOSPlatform('FreeBSD'))">
+		<ZerostrapFreeBSDNativeDirectory Condition="'$(ZerostrapFreeBSDNativeDirectory)' == ''">$(MSBuildThisFileDirectory)external/LibreWPF/freebsd-x64/</ZerostrapFreeBSDNativeDirectory>
+		<ZerostrapFreeBSDNativeDirectory>$([MSBuild]::EnsureTrailingSlash('$(ZerostrapFreeBSDNativeDirectory)'))</ZerostrapFreeBSDNativeDirectory>
+	</PropertyGroup>
+
+	<PropertyGroup>
+		<Version Condition="'$(Version)' == ''">$(ZerostrapVersion)</Version>
+		<FileVersion>$(Version)</FileVersion>
+		<AssemblyVersion>$(Version)</AssemblyVersion>
+		<InformationalVersion>$(Version)</InformationalVersion>
+	</PropertyGroup>
+
+</Project>
