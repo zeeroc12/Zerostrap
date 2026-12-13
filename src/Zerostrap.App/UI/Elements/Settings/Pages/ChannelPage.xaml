@@ -225,6 +225,12 @@
           <controls:OptionControl Header="{resources:Loc Ui_Channel_RobloxPriority}" Description="{Binding RobloxPriorityDescription, Mode=OneWay}" Visibility="{x:Static platform:PlatformFeatureVisibility.WindowsIntegration}">
             <ComboBox Grid.Column="1" Margin="8,0,8,0" Padding="10,5,10,5" Width="200" ItemsSource="{Binding PriorityOptions}" SelectedItem="{Binding SelectedPriority, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" />
           </controls:OptionControl>
+          <controls:OptionControl Header="{Binding SettingsGuideHeader, Mode=OneWay}" Description="{Binding SettingsGuideDescription, Mode=OneWay}">
+            <ui:ToggleSwitch IsChecked="{Binding SettingsGuideEnabled, Mode=TwoWay}" />
+          </controls:OptionControl>
+          <controls:OptionControl Header="{Binding GpuPreferenceHeader, Mode=OneWay}" Description="{Binding GpuPreferenceDescription, Mode=OneWay}" Visibility="{x:Static platform:PlatformFeatureVisibility.WindowsIntegration}">
+            <ComboBox Grid.Column="1" Margin="8,0,8,0" Padding="10,5,10,5" Width="260" ItemsSource="{Binding GpuPreferenceOptions}" SelectedIndex="{Binding SelectedGpuPreferenceIndex, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" />
+          </controls:OptionControl>
 
                         <controls:OptionControl HelpLink="https://github.com/zeeroc12/Zerostrap" Description="{resources:Loc Menu_Behaviour_ForceRobloxReinstall_Description}" Header="{resources:Loc Menu_Behaviour_ForceRobloxReinstall_Title}" Visibility="{x:Static platform:PlatformFeatureVisibility.NotLinux}">
             <FrameworkElement.Style>

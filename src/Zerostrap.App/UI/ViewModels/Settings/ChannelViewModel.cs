@@ -390,6 +390,50 @@ public partial class ChannelViewModel : INotifyPropertyChanged, IDisposable
         }
     }
 
+    public ObservableCollection<string> GpuPreferenceOptions { get; } = new ObservableCollection<string>
+    {
+        Tr.T("Automatic (Windows decides)"),
+        Tr.T("Integrated graphics (saves power)"),
+        Tr.T("Dedicated graphics (more power)"),
+    };
+
+    public int SelectedGpuPreferenceIndex
+    {
+        get => Math.Clamp(App.Settings.Prop.RobloxGpuPreference, 0, 2);
+        set
+        {
+            int normalized = Math.Clamp(value, 0, 2);
+            if (App.Settings.Prop.RobloxGpuPreference != normalized)
+            {
+                App.Settings.Prop.RobloxGpuPreference = normalized;
+                OnPropertyChanged(nameof(SelectedGpuPreferenceIndex));
+            }
+        }
+    }
+
+    public bool SettingsGuideEnabled
+    {
+        get => App.Settings.Prop.SettingsGuideEnabled;
+        set
+        {
+            if (App.Settings.Prop.SettingsGuideEnabled != value)
+            {
+                App.Settings.Prop.SettingsGuideEnabled = value;
+                OnPropertyChanged(nameof(SettingsGuideEnabled));
+            }
+        }
+    }
+
+    public string SettingsGuideHeader => Tr.T("Continuous guide");
+
+    public string SettingsGuideDescription =>
+        Tr.T("Shows a short explanation every time you change a setting that affects the game: what it does and what it causes. It is only text and uses almost nothing.");
+
+    public string GpuPreferenceHeader => Tr.T("Graphics card for Roblox");
+
+    public string GpuPreferenceDescription =>
+        Tr.T("What it does: tells Windows which graphics chip Roblox should use. Use it if: your laptop has two (integrated and dedicated) and Roblox picks the wrong one. Careful: if your PC has only one, nothing changes. It is applied every time Roblox starts.");
+
     public ObservableCollection<string> PriorityOptions { get; set; }
 
     public string SelectedPriority
@@ -1166,6 +1210,7 @@ public partial class ChannelViewModel : INotifyPropertyChanged, IDisposable
     protected void OnPropertyChanged(string propertyName)
     {
         this.PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(propertyName));
+        Zerostrap.Utility.SettingGuide.Notify(this, propertyName);
     }
 
     public ChannelViewModel()

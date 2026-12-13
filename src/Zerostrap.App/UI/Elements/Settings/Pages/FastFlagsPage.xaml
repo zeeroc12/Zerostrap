@@ -235,6 +235,11 @@
       </ComboBox>
       <Button Name="CheckSystemButton" Margin="8,0,0,0" Content="{resources:Loc Ui_FastFlags_ApplyProfile}" Click="CheckSystemButton_Click" />
     </StackPanel>
+    <TextBlock Name="UltraLightHelpText" Margin="0,20,0,0" FontSize="12" TextWrapping="Wrap" Foreground="{DynamicResource TextFillColorTertiaryBrush}" />
+    <StackPanel Margin="0,8,0,0" HorizontalAlignment="Right" Orientation="Horizontal">
+      <Button Name="LowEndButton" Content="Low-end PC mode" Click="LowEndButton_Click" />
+      <Button Name="UltraLightButton" Margin="8,0,0,0" Content="Ultra-light mode" Click="UltraLightButton_Click" />
+    </StackPanel>
         </StackPanel>
       </TabItem>
       <TabItem x:Name="AdvancedFlagsTab" Visibility="Collapsed">
@@ -246,6 +251,14 @@
         </TabItem.Header>
         <StackPanel Margin="10">
           <ui:InfoBar Padding="8" IsClosable="False" IsOpen="True" Severity="Informational" Message="{resources:Loc Ui_FastFlags_TheseOptionsOnlySwapSomeOf}" />
+          <ui:CardExpander Margin="0,8,0,0" IsExpanded="True">
+            <HeaderedContentControl.Header>
+              <StackPanel>
+                <TextBlock Name="ObjectsGroupTitle" FontSize="14.4" />
+                <TextBlock Name="ObjectsGroupSub" Margin="0,2,0,0" FontSize="12" Foreground="{DynamicResource TextFillColorTertiaryBrush}" />
+              </StackPanel>
+            </HeaderedContentControl.Header>
+            <StackPanel>
           <controls:OptionControl HelpLink="https://github.com/zeeroc12/Zerostrap" Header="{resources:Loc Ui_FastFlags_Particles}" Description="{resources:Loc Ui_FastFlags_FireSmokeExplosionsSparklesAndForce}">
             <ComboBox Width="200" Padding="10,5,10,5" SelectedIndex="{Binding TextureParticleStyle, Mode=TwoWay}">
               <ComboBoxItem Content="Roblox default" />
@@ -271,6 +284,16 @@
               <TextBlock Width="44" Margin="8,0,0,0" VerticalAlignment="Center" TextAlignment="Right" Text="{Binding TextureStudShadeDisplay}" />
             </StackPanel>
           </controls:OptionControl>
+            </StackPanel>
+          </ui:CardExpander>
+          <ui:CardExpander Margin="0,8,0,0" IsExpanded="False">
+            <HeaderedContentControl.Header>
+              <StackPanel>
+                <TextBlock Name="WaterGroupTitle" FontSize="14.4" />
+                <TextBlock Name="WaterGroupSub" Margin="0,2,0,0" FontSize="12" Foreground="{DynamicResource TextFillColorTertiaryBrush}" />
+              </StackPanel>
+            </HeaderedContentControl.Header>
+            <StackPanel>
           <controls:OptionControl Header="{resources:Loc Ui_FastFlags_Water}" Description="{resources:Loc Ui_FastFlags_TheRipplesOnTerrainWater}">
             <ComboBox Width="200" Padding="10,5,10,5" SelectedIndex="{Binding TextureWaterStyle, Mode=TwoWay}">
               <ComboBoxItem Content="Roblox default" />
@@ -327,6 +350,16 @@
               <TextBlock Width="44" Margin="8,0,0,0" VerticalAlignment="Center" TextAlignment="Right" Text="{Binding TextureWaterGlitchDisplay}" />
             </StackPanel>
           </controls:OptionControl>
+            </StackPanel>
+          </ui:CardExpander>
+          <ui:CardExpander Margin="0,8,0,0" IsExpanded="False">
+            <HeaderedContentControl.Header>
+              <StackPanel>
+                <TextBlock Name="TerrainGroupTitle" FontSize="14.4" />
+                <TextBlock Name="TerrainGroupSub" Margin="0,2,0,0" FontSize="12" Foreground="{DynamicResource TextFillColorTertiaryBrush}" />
+              </StackPanel>
+            </HeaderedContentControl.Header>
+            <StackPanel>
           <controls:OptionControl Header="{resources:Loc Ui_FastFlags_Terrain}" Description="{resources:Loc Ui_FastFlags_StretchTheGroundTexturesAndChange}">
             <ui:ToggleSwitch IsChecked="{Binding TextureTerrainEnabled, Mode=TwoWay}" />
           </controls:OptionControl>
@@ -342,6 +375,8 @@
               <TextBlock Width="44" Margin="8,0,0,0" VerticalAlignment="Center" TextAlignment="Right" Text="{Binding TextureTerrainRepeatDisplay}" />
             </StackPanel>
           </controls:OptionControl>
+            </StackPanel>
+          </ui:CardExpander>
         </StackPanel>
       </TabItem>
       <TabItem x:Name="NvidiaTab" IsEnabled="{Binding HasNvidiaGpu}" ToolTip="{Binding NvidiaTabUnavailableReason}" Visibility="{Binding NvidiaTabSupported, Converter={StaticResource BooleanToVisibilityConverter}}">

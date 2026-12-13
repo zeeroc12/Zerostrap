@@ -589,6 +589,7 @@ public partial class Bootstrapper
         DateTime launchStartedUtc = DateTime.UtcNow;
         try
         {
+            Zerostrap.Utility.GpuPreferenceService.Apply(startInfo.FileName, App.Settings.Prop.RobloxGpuPreference);
             _robloxProcess = Process.Start(startInfo) ?? throw new InvalidOperationException("Failed to start Roblox process.");
             int initialProcessId = _robloxProcess.Id;
             if (_launchMode == LaunchMode.Player && FleasionBridge.ManagesPlayerLaunch)

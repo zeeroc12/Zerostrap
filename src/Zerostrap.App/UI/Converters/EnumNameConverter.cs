@@ -31,7 +31,7 @@ internal sealed class EnumNameConverter : IValueConverter
             {
                 if (enumNameAttribute.StaticName != null)
                 {
-                    return enumNameAttribute.StaticName;
+                    return Zerostrap.Utility.Tr.T(enumNameAttribute.StaticName);
                 }
                 if (enumNameAttribute.FromTranslation != null)
                 {
