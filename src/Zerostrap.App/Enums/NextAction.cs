@@ -1,9 +1,0 @@
-namespace Zerostrap.Enums;
-
-public enum NextAction
-{
-    Terminate,
-    LaunchSettings,
-    LaunchRoblox,
-    LaunchRobloxStudio
-}
