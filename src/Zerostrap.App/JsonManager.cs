@@ -204,7 +204,6 @@ public class JsonManager<T>
                 AdoptExternalChanges(LOG_IDENT_CLASS + "::Save");
             JsonFile.SerializeAtomic(FileLocation, Prop, JsonOptions.Indented, createBackup);
             LastFileHash = SafeGetFileHash(FileLocation);
-            App.Logger?.WriteLine(LOG_IDENT_CLASS + "::Save", "Saved " + Path.GetFileName(FileLocation));
             if (SupportsMerge)
             {
                 _baseline = Snapshot(Prop);

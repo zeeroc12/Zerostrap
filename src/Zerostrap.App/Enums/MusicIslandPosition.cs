@@ -1,0 +1,11 @@
+namespace Zerostrap.Enums;
+
+public enum MusicIslandPosition
+{
+    BottomRight,
+    BottomCenter,
+    BottomLeft,
+    TopRight,
+    TopCenter,
+    TopLeft,
+}

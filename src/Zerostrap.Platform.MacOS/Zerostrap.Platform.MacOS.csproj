@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<TargetFramework>net10.0</TargetFramework>
+		<Nullable>enable</Nullable>
+		<AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<LangVersion>latest</LangVersion>
+		<RootNamespace>Zerostrap.Platform.MacOS</RootNamespace>
+		<AssemblyName>Zerostrap.Platform.MacOS</AssemblyName>
+	</PropertyGroup>
+	<ItemGroup>
+		<ProjectReference Include="..\Zerostrap.Core\Zerostrap.Core.csproj" />
+		<ProjectReference Include="..\Zerostrap.Platform.Abstractions\Zerostrap.Platform.Abstractions.csproj" />
+	</ItemGroup>
+</Project>

@@ -69,7 +69,7 @@ public partial class AboutPage : UiPage
     {
         try
         {
-            Zerostrap.UI.Frontend.ShowMessageBox(Zerostrap.Utility.Tr.T("Hi! I'm Zero. If you're unsure about a setting, read its description before you move it. I'm here to help!"), MessageBoxImage.Information);
+            Zerostrap.UI.Frontend.ShowMessageBox("Thank you, Erik 💖", MessageBoxImage.Information);
         }
         catch (Exception ex)
         {

@@ -782,17 +782,6 @@ public partial class MainWindow : WpfUiWindow, INavigationWindow
         //IL_01cc: Unknown result type (might be due to invalid IL or missing references)
         //IL_01de: Expected O, but got Unknown
         InitializeComponent();
-        PreviewMouseDown += (guideSender, guideArgs) => Zerostrap.Utility.SettingGuide.MarkInteraction(guideArgs.OriginalSource);
-        PreviewKeyDown += (guideSender, guideArgs) => Zerostrap.Utility.SettingGuide.MarkInteraction(System.Windows.Input.Keyboard.FocusedElement);
-        PreviewMouseMove += (guideSender, guideArgs) =>
-        {
-            if (guideArgs.LeftButton == System.Windows.Input.MouseButtonState.Pressed)
-                Zerostrap.Utility.SettingGuide.MarkInteraction(guideArgs.OriginalSource);
-        };
-        Zerostrap.Utility.SettingGuide.GuideReady += OnSettingGuideReady;
-        Closed += (guideSender, guideArgs) => Zerostrap.Utility.SettingGuide.GuideReady -= OnSettingGuideReady;
-        ContentRendered += (guideSender, guideArgs) =>
-            Dispatcher.BeginInvoke(System.Windows.Threading.DispatcherPriority.ApplicationIdle, new Action(PromptLowEndProfileOnce));
         Zerostrap.UI.NavigationSoundSuppressor.Attach(RootFrame);
         Wpf.Ui.Controls.StickyTabStrip.Register();
         SyncHomeTargetMenuBrush();
@@ -7755,68 +7744,6 @@ public partial class MainWindow : WpfUiWindow, INavigationWindow
     private void WpfUiWindow_Closing(object sender, CancelEventArgs e)
     {
         SaveWindowState();
-        AutoSaveOnClose();
-    }
-
-    private void OnSettingGuideReady(string title, string message, bool careful)
-    {
-        Dispatcher.BeginInvoke(new Action(() =>
-        {
-            try
-            {
-                SettingGuideSnackbar.Show(title, message, careful ? SymbolRegular.Warning24 : SymbolRegular.Info24, ControlAppearance.Secondary);
-            }
-            catch (Exception ex)
-            {
-                App.Logger.WriteException("MainWindow::SettingGuide", ex);
-            }
-        }));
-    }
-
-    private void PromptLowEndProfileOnce()
-    {
-        try
-        {
-            if (App.Settings.Prop.LowEndPromptShown || !Zerostrap.Utility.LowEndProfile.IsLowEnd)
-                return;
-
-            App.Settings.Prop.LowEndPromptShown = true;
-            App.Settings.Save();
-            MessageBoxResult answer = Zerostrap.UI.Frontend.ShowMessageBox(
-                Zerostrap.Utility.LowEndProfile.PromptText(),
-                MessageBoxImage.Question,
-                MessageBoxButton.YesNo,
-                MessageBoxResult.Yes
-            );
-            if (answer == MessageBoxResult.Yes)
-            {
-                Zerostrap.Utility.LowEndProfile.Apply();
-                Zerostrap.UI.Frontend.ShowMessageBox(Zerostrap.Utility.LowEndProfile.DoneText(), MessageBoxImage.Asterisk);
-            }
-        }
-        catch (Exception ex)
-        {
-            App.Logger.WriteException("MainWindow::LowEndPrompt", ex);
-        }
-    }
-
-    private void AutoSaveOnClose()
-    {
-        try
-        {
-            if (DataContext is MainWindowViewModel saveViewModel)
-            {
-                System.Threading.Tasks.Task.Run(() => saveViewModel.TrySaveSettingsAsync(false, false)).Wait(TimeSpan.FromSeconds(10));
-            }
-            App.Settings.FlushDeferred();
-            App.FastFlags.FlushDeferred();
-            App.State.FlushDeferred();
-            App.Logger.WriteLine("MainWindow::AutoSaveOnClose", "Settings were saved when the window closed");
-        }
-        catch (Exception ex)
-        {
-            App.Logger.WriteException("MainWindow::AutoSaveOnClose", ex);
-        }
     }
 
     private void WpfUiWindow_Closed(object sender, EventArgs e)

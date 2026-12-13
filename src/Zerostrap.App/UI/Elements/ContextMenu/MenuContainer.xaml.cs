@@ -215,8 +215,7 @@ public partial class MenuContainer : WpfUiWindow
             LogTracerMenuItem.Visibility = Visibility.Visible;
         if (_activityWatcher?.InGame == true)
             ActivityWatcher_OnGameJoin(_activityWatcher, EventArgs.Empty);
-        if (Environment.ProcessorCount >= 6)
-            Dispatcher.BeginInvoke(DispatcherPriority.ApplicationIdle, new Action(PrewarmJoinNotification));
+        Dispatcher.BeginInvoke(DispatcherPriority.Background, new Action(PrewarmJoinNotification));
     }
 
     public static void SyncSessionDockHotkey()

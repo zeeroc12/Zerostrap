@@ -987,13 +987,13 @@ public class BehaviourViewModel : NotifyPropertyChangedViewModel
 
     public string PrioritizeRobloxDescription =>
         Zerostrap.Utility.Platform.UsesLinuxHost
-            ? Zerostrap.Utility.Tr.T("Gives Roblox a larger CPU share while it is in the foreground. A custom Roblox Priority choice takes precedence.")
-            : Zerostrap.Utility.Tr.T("Uses safe Above Normal scheduling while Roblox is in the foreground. A custom Roblox Priority choice takes precedence.");
+            ? "Gives Roblox a larger CPU share while it is in the foreground. A custom Roblox Priority choice takes precedence."
+            : "Uses safe Above Normal scheduling while Roblox is in the foreground. A custom Roblox Priority choice takes precedence.";
 
     public string ReduceResourcesDescription =>
         Zerostrap.Utility.Platform.UsesLinuxHost
-            ? Zerostrap.Utility.Tr.T("Lowers Roblox's CPU share while another app is active, then restores it when you return.")
-            : Zerostrap.Utility.Tr.T("Lowers Roblox's Windows scheduling priority while another app is active, then restores it when you return.");
+            ? "Lowers Roblox's CPU share while another app is active, then restores it when you return."
+            : "Lowers Roblox's Windows scheduling priority while another app is active, then restores it when you return.";
 
     public Visibility CleanRobloxCacheVisibility => Visibility.Visible;
 
@@ -2163,7 +2163,7 @@ public class BehaviourViewModel : NotifyPropertyChangedViewModel
             }
             CpuModelName = text;
             CpuSummary =
-                string.Format(Zerostrap.Utility.Tr.T("{0}, {1} physical cores, {2} logical processors. Automatic uses every available processor."), text, physicalCoreCount, processorCount);
+                $"{text}, {physicalCoreCount} physical cores, {processorCount} logical processors. Automatic uses every available processor.";
             if (Zerostrap.Utility.Platform.UsesLinuxHost && Zerostrap.Core.CpuTopology.IsolatedCpus.Count > 0)
             {
                 CpuSummary =
@@ -2200,7 +2200,7 @@ public class BehaviourViewModel : NotifyPropertyChangedViewModel
             CpuOptions.Add("Automatic");
             _selectedCpuPriority = "Automatic";
             CpuModelName = "Unknown CPU";
-            CpuSummary = Zerostrap.Utility.Tr.T("CPU information unavailable. Automatic uses every available processor.");
+            CpuSummary = "CPU information unavailable. Automatic uses every available processor.";
             OnPropertyChanged(nameof(SelectedCpuPriority));
         }
     }

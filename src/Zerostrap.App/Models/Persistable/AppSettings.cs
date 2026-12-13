@@ -251,9 +251,6 @@ namespace Zerostrap.Models.Persistable
         public bool OptimizeRoblox { get; set; } = false;
 
         public bool RobloxEfficiencyMode { get; set; } = false;
-        public int RobloxGpuPreference { get; set; } = 0;
-        public bool SettingsGuideEnabled { get; set; } = true;
-        public bool LowEndPromptShown { get; set; } = false;
         public bool RobloxMemoryLimitEnabled { get; set; } = false;
         public int RobloxMemoryLimitMb { get; set; } = 4096;
         public bool ReduceMemoryOutOfFocus { get; set; } = false;

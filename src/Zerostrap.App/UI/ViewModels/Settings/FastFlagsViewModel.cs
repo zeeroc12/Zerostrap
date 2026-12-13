@@ -279,12 +279,12 @@ public class FastFlagsViewModel : NotifyPropertyChangedViewModel
     public IReadOnlyDictionary<int, string?> GrassMovementOptions { get; } =
         new Dictionary<int, string?>
         {
-            { 0, Zerostrap.Utility.Tr.T("No Movement") },
-            { 1, Zerostrap.Utility.Tr.T("Minimal Movement") },
-            { 2, Zerostrap.Utility.Tr.T("Medium Movement") },
-            { 3, Zerostrap.Utility.Tr.T("High Movement") },
-            { 4, Zerostrap.Utility.Tr.T("Ultra Movement") },
-            { 5, Zerostrap.Utility.Tr.T("Default Movement") },
+            { 0, "No Movement" },
+            { 1, "Minimal Movement" },
+            { 2, "Medium Movement" },
+            { 3, "High Movement" },
+            { 4, "Ultra Movement" },
+            { 5, "Default Movement" },
         };
 
     public int SelectedGrassMovementFactor
@@ -591,7 +591,7 @@ public class FastFlagsViewModel : NotifyPropertyChangedViewModel
         if (_waterPreviewFrames is not { Length: > 0 } frames)
             return;
         _waterPreviewIndex = (_waterPreviewIndex + 1) % frames.Length;
-        _waterPreviewStatus = string.Format(Zerostrap.Utility.Tr.T("Frame {0} of {1}"), _waterPreviewIndex + 1, frames.Length);
+        _waterPreviewStatus = "Frame " + (_waterPreviewIndex + 1) + " of " + frames.Length;
         OnPropertyChanged(nameof(TextureWaterPreview));
         OnPropertyChanged(nameof(TextureWaterPreviewStatus));
     }

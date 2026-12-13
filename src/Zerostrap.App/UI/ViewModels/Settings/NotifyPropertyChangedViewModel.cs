@@ -11,7 +11,6 @@ public class NotifyPropertyChangedViewModel : INotifyPropertyChanged
     public void OnPropertyChanged([CallerMemberName] string? propertyName = null)
     {
         this.PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(propertyName));
-        Zerostrap.Utility.SettingGuide.Notify(this, propertyName);
     }
 
     protected bool SetProperty<T>(ref T field, T value, [CallerMemberName] string? propertyName = null)
