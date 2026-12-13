@@ -1,7 +1,7 @@
 ﻿<Project>
 
 	<PropertyGroup>
-		<ZerostrapVersion>2.0.0.0</ZerostrapVersion>
+		<ZerostrapVersion>2.0.5.0</ZerostrapVersion>
 	</PropertyGroup>
 
 	<PropertyGroup>

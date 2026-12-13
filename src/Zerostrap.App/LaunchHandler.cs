@@ -402,14 +402,29 @@ public static class LaunchHandler
         WaitForElevationPredecessor();
         if (OperatingSystem.IsWindows())
         {
-            System.Diagnostics.Stopwatch jumpList = System.Diagnostics.Stopwatch.StartNew();
-            Zerostrap.UI.TaskbarJumpList.Apply();
-            jumpList.Stop();
-            if (jumpList.ElapsedMilliseconds > 250)
-                App.Logger.WriteLine(
-                    "LaunchHandler::LaunchSettings",
-                    "The taskbar jump list took " + jumpList.ElapsedMilliseconds + " ms to apply"
-                );
+            Action applyJumpList = () =>
+            {
+                try
+                {
+                    System.Diagnostics.Stopwatch jumpList = System.Diagnostics.Stopwatch.StartNew();
+                    Zerostrap.UI.TaskbarJumpList.Apply();
+                    jumpList.Stop();
+                    if (jumpList.ElapsedMilliseconds > 250)
+                        App.Logger.WriteLine(
+                            "LaunchHandler::LaunchSettings",
+                            "The taskbar jump list took " + jumpList.ElapsedMilliseconds + " ms to apply"
+                        );
+                }
+                catch (Exception ex)
+                {
+                    App.Logger.WriteException("LaunchHandler::JumpList", ex);
+                }
+            };
+            Application? jumpListApplication = Application.Current;
+            if (jumpListApplication != null)
+                jumpListApplication.Dispatcher.BeginInvoke(System.Windows.Threading.DispatcherPriority.ApplicationIdle, applyJumpList);
+            else
+                applyJumpList();
         }
         using InterProcessLock interProcessLock = AcquireSettingsLock();
         if (interProcessLock.IsAcquired)

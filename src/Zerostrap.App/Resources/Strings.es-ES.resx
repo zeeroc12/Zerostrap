@@ -757,7 +757,7 @@ Si no es así, informe de esta excepción a través de un [Problema en GitHub]({
     <value>Agradecimientos Especiales</value>
   </data>
   <data name="Menu.About.Description" xml:space="preserve">
-    <value>Un iniciador alternativo de Roblox con un montón de características adicionales.</value>
+    <value>Zerostrap te explica para qué sirve cada ajuste antes de que lo muevas, para que juegues mejor sin romper nada. Basado en Voidstrap y Bloxstrap; de código abierto y no afiliado a Roblox.</value>
   </data>
   <data name="Menu.About.DiscordServer" xml:space="preserve">
     <value>Servidor de Discord</value>
@@ -860,7 +860,7 @@ Si no es así, informe de esta excepción a través de un [Problema en GitHub]({
     <value>Configura lo que Zerostrap debe hacer al iniciar Roblox.</value>
   </data>
   <data name="Menu.Behaviour.ForceRobloxReinstall.Description" xml:space="preserve">
-    <value>Roblox se instalará limpiamente en la siguiente ejecución.</value>
+    <value>Qué hace: la próxima vez que abras Roblox, lo instala desde cero. Úsalo si: Roblox falla o se cierra solo y nada lo arregla. Cuidado: esa vez tardará más en abrir.</value>
   </data>
   <data name="Menu.Behaviour.ForceRobloxReinstall.Title" xml:space="preserve">
     <value>Forzar la reinstalación de Roblox</value>
@@ -945,7 +945,7 @@ Más Información:
 NO los uses para importar grandes "listas de flags" creadas por otras personas que prometen mejorar el rendimiento u otros aspectos. Estas están sujetas a los problemas mencionados anteriormente y pueden causar problemas porque es posible que no estés completamente consciente de los cambios que están realizando. Si estabas a punto de hacer eso, RETROCEDE.</value>
   </data>
   <data name="Menu.FastFlags.Description" xml:space="preserve">
-    <value>Controla que tan específicos son los parámetros y características del motor de Roblox.</value>
+    <value>Controla qué tan específicos son los parámetros y características del motor de Roblox.</value>
   </data>
   <data name="Menu.FastFlags.Editor.Description" xml:space="preserve">
     <value>Controla tus propias Fast Flags. Úsalo con cuidado.</value>
@@ -962,13 +962,13 @@ NO los uses para importar grandes "listas de flags" creadas por otras personas q
     <value>Versión preferida del menú de escape</value>
   </data>
   <data name="Menu.FastFlags.Presets.FixDisplayScaling.Description" xml:space="preserve">
-    <value>Roblox reduce tu calidad de renderizado dependiendo en como está escalada tu resolución en Windows.</value>
+    <value>Qué hace: evita que Roblox baje la calidad de render por el escalado de pantalla de Windows. Úsalo si: usas escalado (125%, 150%) y el juego se ve borroso. Cuidado: puede bajar los FPS en equipos modestos.</value>
   </data>
   <data name="Menu.FastFlags.Presets.FixDisplayScaling.Title" xml:space="preserve">
     <value>Preservar la calidad de renderizado con escalado de resolución</value>
   </data>
   <data name="Menu.FastFlags.Presets.FPSLimit.Description" xml:space="preserve">
-    <value>Establece a 0 por defecto si quieres usar el desbloqueador de fotogramas nativo de Roblox.</value>
+    <value>Qué hace: pone un límite de FPS. Pon 0 si quieres usar el desbloqueador de fotogramas propio de Roblox. Consejo: un límite que tu PC pueda sostener (60, por ejemplo) da FPS más estables que dejarlo sin límite.</value>
   </data>
   <data name="Menu.FastFlags.Presets.FPSLimit.Title" xml:space="preserve">
     <value>Límite de velocidad de fotogramas</value>
@@ -1679,7 +1679,7 @@ Por favor cierre las aplicaciones que estén usando los archivos de Roblox, y vu
     <value>Canal</value>
   </data>
   <data name="Menu.ChannelChanger.Description" xml:space="preserve">
-    <value>Elige el canal de implementación. No lo cambies a menos que sepas lo que haces.</value>
+    <value>Qué hace: elige de qué canal de Roblox se instala el juego. Cuidado: es un ajuste para gente avanzada; un canal que no existe da errores. Si no sabes cuál usar, déjalo en production.</value>
   </data>
   <data name="Common.Version" xml:space="preserve">
     <value>Versión</value>
@@ -1703,13 +1703,13 @@ Por favor cierre las aplicaciones que estén usando los archivos de Roblox, y vu
     <value>Desactivar la telemetría de Roblox</value>
   </data>
   <data name="Menu.FastFlags.Presets.Telemetry.Description" xml:space="preserve">
-    <value>Nota: esto desactiva solo parte de la telemetría de Roblox.</value>
+    <value>Qué hace: apaga una parte de la telemetría de Roblox (datos de uso que se envían). Cuidado: solo desactiva una parte, no toda.</value>
   </data>
   <data name="Menu.FastFlags.Presets.Preload.Title" xml:space="preserve">
     <value>Precargar</value>
   </data>
   <data name="Menu.FastFlags.Presets.Preload.Description" xml:space="preserve">
-    <value>Precarga la mayoría de texturas y fuentes (Advertencia: ¡puede aumentar el tiempo de carga!)</value>
+    <value>Qué hace: carga por adelantado la mayoría de texturas y fuentes. Úsalo si: tienes RAM de sobra y quieres menos carga de texturas mientras juegas. Cuidado: puede aumentar el tiempo de carga y no conviene con poca RAM.</value>
   </data>
   <data name="Menu.FastFlags.Presets.Layered.Title" xml:space="preserve">
     <value>Ropa en capas</value>
@@ -2137,7 +2137,7 @@ Escribe exactamente la frase que se muestra abajo para aceptar estas restriccion
     <value>Quitar VNG no revierte una migración de cuenta ni restaura el acceso a la aplicación global.</value>
   </data>
   <data name="Mtu.Description" xml:space="preserve">
-    <value>Limita el tamaño de los paquetes para todas las aplicaciones, incluido Roblox. Requiere acceso de administrador y se mantiene tras reiniciar. Puede que no mejore el ping.</value>
+    <value>Qué hace: limita el tamaño de los paquetes de red para todas las apps, incluido Roblox. Requiere permisos de administrador y se mantiene al reiniciar. Cuidado: puede no mejorar el ping y un valor mal puesto puede dar problemas de conexión; si tu internet va bien, déjalo como está.</value>
   </data>
   <data name="Mtu.Adapter" xml:space="preserve">
     <value>Selecciona un adaptador de red y una versión de IP</value>
@@ -4000,7 +4000,7 @@ Roblox se descargará cuando lo inicies por primera vez a través de Zerostrap. 
     <value>Máx</value>
   </data>
   <data name="Ui.FastFlags.ConfigureTheRenderingApiForRoblox" xml:space="preserve">
-    <value>Configura la API de renderizado de Roblox. Pulsa Alt Intro al pasar a pantalla completa si usas Direct3D. ¡Vulkan puede causar algunos errores!.</value>
+    <value>Qué hace: elige la tecnología gráfica con la que Roblox dibuja (Direct3D, Vulkan, OpenGL). Úsalo si: Roblox se ve mal o falla con la opción actual. Cuidado: Vulkan puede dar errores, y con Direct3D pulsa Alt+Enter al pasar a pantalla completa. Si dudas, deja la opción por defecto.</value>
   </data>
   <data name="Ui.FastFlags.RenderingMode" xml:space="preserve">
     <value>Modo de renderizado</value>
@@ -4027,7 +4027,7 @@ Roblox se descargará cuando lo inicies por primera vez a través de Zerostrap. 
     <value>Opacidad de los cuadrados</value>
   </data>
   <data name="Ui.FastFlags.HowSolidTheSquaresLook" xml:space="preserve">
-    <value>Lo sólidos que se ven los cuadrados</value>
+    <value>Qué tan sólidos se ven los cuadrados</value>
   </data>
   <data name="Ui.FastFlags.Studs" xml:space="preserve">
     <value>Studs</value>
@@ -4039,7 +4039,7 @@ Roblox se descargará cuando lo inicies por primera vez a través de Zerostrap. 
     <value>Sombreado plano</value>
   </data>
   <data name="Ui.FastFlags.HowBrightFlatSurfacesLook50" xml:space="preserve">
-    <value>Lo brillantes que se ven las superficies planas. 50% coincide con el brillo normal</value>
+    <value>Qué tan brillantes se ven las superficies planas. 50% coincide con el brillo normal</value>
   </data>
   <data name="Ui.FastFlags.Water" xml:space="preserve">
     <value>Agua</value>
@@ -4165,7 +4165,7 @@ Roblox se descargará cuando lo inicies por primera vez a través de Zerostrap. 
     <value>Limpiar caché de Roblox</value>
   </data>
   <data name="Ui.Bootstrapper.DeletesAllFilesInRobloxS" xml:space="preserve">
-    <value>Elimina todos los archivos de las carpetas de caché de Roblox para liberar espacio. ¡Los juegos cargarán más lento temporalmente después de esto!</value>
+    <value>Qué hace: borra los archivos de caché de Roblox para liberar espacio en el disco. Úsalo si: te falta espacio o algo se ve mal por archivos dañados. Cuidado: los juegos cargarán más lento la primera vez después de limpiar.</value>
   </data>
   <data name="Ui.Bootstrapper.Clean" xml:space="preserve">
     <value>Limpiar</value>
@@ -4183,7 +4183,7 @@ Roblox se descargará cuando lo inicies por primera vez a través de Zerostrap. 
     <value>Liberar memoria cuando Roblox no está en primer plano</value>
   </data>
   <data name="Ui.Bootstrapper.AfterRobloxRemainsUnfocusedUnusedWorking" xml:space="preserve">
-    <value>Si Roblox sigue sin estar en primer plano, se libera la memoria de trabajo sin usar. No se libera mientras juegas.</value>
+    <value>Qué hace: cuando Roblox lleva un rato sin estar en primer plano, libera la memoria que no usa. Úsalo si: tienes poca RAM y dejas Roblox abierto de fondo. Cuidado: no libera nada mientras juegas, así que no cambia tus FPS.</value>
   </data>
   <data name="Ui.Bootstrapper.PrioritizeRobloxWhileFocused" xml:space="preserve">
     <value>Priorizar Roblox en primer plano</value>
@@ -4429,7 +4429,7 @@ Roblox se descargará cuando lo inicies por primera vez a través de Zerostrap. 
     <value>Bloqueador de telemetría</value>
   </data>
   <data name="Ui.Integrations.BlockRobloxTelemetryAdministratorAccessIs" xml:space="preserve">
-    <value>Bloquea la telemetría de Roblox. Se necesita acceso de administrador una vez.</value>
+    <value>Qué hace: bloquea la telemetría de Roblox (datos de uso que envía el juego). Necesita permisos de administrador una sola vez. Cuidado: cambia una configuración de Windows; si después tienes problemas para conectarte, desactívalo.</value>
   </data>
   <data name="Ui.Integrations.FPSUnlocker" xml:space="preserve">
     <value>Desbloqueo de FPS</value>
@@ -4540,13 +4540,13 @@ Roblox se descargará cuando lo inicies por primera vez a través de Zerostrap. 
     <value>Incluir versiones preliminares</value>
   </data>
   <data name="Ui.Channel.UpdatesToTestBuildsAsSoon" xml:space="preserve">
-    <value>Actualiza a versiones de prueba en cuanto se publican. Están menos probadas que las normales y pueden fallar, así que déjalo desactivado salvo que quieras versiones anticipadas.</value>
+    <value>Qué hace: instala las versiones de prueba de Roblox en cuanto se publican. Úsalo si: quieres probar las novedades antes que nadie. Cuidado: están menos probadas y pueden fallar. Si solo quieres jugar, déjalo apagado.</value>
   </data>
   <data name="Ui.Channel.LaunchRobloxWithoutZerostrap" xml:space="preserve">
     <value>Iniciar Roblox sin Zerostrap</value>
   </data>
   <data name="Ui.Channel.JoiningAGameFromYourBrowser" xml:space="preserve">
-    <value>Unirte a un juego desde el navegador abre Roblox directamente, y al iniciarlo desde Zerostrap este se cierra en cuanto arranca Roblox. Las superposiciones y el resto de funciones de Zerostrap en el juego dejan de funcionar.</value>
+    <value>Qué hace: Roblox se abre directo desde el navegador y, si lo abres desde Zerostrap, este se cierra en cuanto Roblox arranca. Úsalo si: tu PC es muy modesta y quieres que Zerostrap gaste lo mínimo. Cuidado: mientras está activo dejan de funcionar los overlays y el resto de funciones de Zerostrap dentro del juego.</value>
   </data>
   <data name="Ui.Channel.DisplayAndResolution" xml:space="preserve">
     <value>Pantalla y resolución</value>
@@ -4576,7 +4576,7 @@ Roblox se descargará cuando lo inicies por primera vez a través de Zerostrap. 
     <value>Aceleración por hardware</value>
   </data>
   <data name="Ui.Channel.UsesTheGPUToRenderZerostrap" xml:space="preserve">
-    <value>Usa la GPU para mostrar Zerostrap. Desactívala por compatibilidad o para usar menos memoria de vídeo.</value>
+    <value>Qué hace: usa la GPU para dibujar la ventana de Zerostrap. Úsalo si: quieres una interfaz más fluida. Cuidado: apágalo si la ventana se ve rara o falla, o si quieres gastar menos memoria de video.</value>
   </data>
   <data name="Ui.Channel.DisplaysZerostrapsDiscordRPC" xml:space="preserve">
     <value>Muestra la RPC de Discord de Zerostrap.</value>
@@ -4627,13 +4627,13 @@ Roblox se descargará cuando lo inicies por primera vez a través de Zerostrap. 
     <value>Comprimir instalaciones de Roblox</value>
   </data>
   <data name="Ui.Channel.PacksRobloxIntoACompressedArchive" xml:space="preserve">
-    <value>Empaqueta Roblox en un archivo comprimido mientras está cerrado, alrededor de un 40% más pequeño en disco. Solo se descomprime primero la versión que inicias, lo que tarda uno o dos segundos.</value>
+    <value>Qué hace: guarda Roblox comprimido mientras está cerrado, alrededor de un 40% más pequeño en el disco. Úsalo si: tu disco está casi lleno. Cuidado: al abrir Roblox se descomprime primero la versión que inicias, y eso tarda uno o dos segundos.</value>
   </data>
   <data name="Ui.Channel.AllocatedMemory" xml:space="preserve">
     <value>Memoria asignada</value>
   </data>
   <data name="Ui.Channel.HowMuchMemoryRobloxIsAllowed" xml:space="preserve">
-    <value>Cuánta memoria puede usar Roblox</value>
+    <value>Qué hace: limita cuánta memoria RAM puede usar Roblox. Úsalo si: tu PC tiene poca RAM y quieres que no se llene. Cuidado: si lo pones muy bajo, Roblox puede dar tirones o cerrarse; deja siempre memoria libre para Windows.</value>
   </data>
   <data name="Ui.Channel.GameUpdateDelivery" xml:space="preserve">
     <value>Entrega de actualizaciones</value>
@@ -4651,13 +4651,13 @@ Roblox se descargará cuando lo inicies por primera vez a través de Zerostrap. 
     <value>Anticipada (Opt in)</value>
   </data>
   <data name="Ui.Channel.ChecksRobloxSOwnVersionServer" xml:space="preserve">
-    <value>Consulta primero el servidor de versiones de Roblox, para detectar una actualización nueva en cuanto sale en lugar de esperar a la copia en caché</value>
+    <value>Qué hace: consulta primero el servidor de versiones de Roblox para detectar una actualización en cuanto sale, sin esperar a la copia en caché. Úsalo si: quieres tener Roblox siempre al día. Cuidado: recibes las versiones nuevas antes de que se corrijan sus primeros errores.</value>
   </data>
   <data name="Ui.Channel.LateOptOut" xml:space="preserve">
     <value>Tardía (Opt out)</value>
   </data>
   <data name="Ui.Channel.KeepsTheVersionYouHaveFor" xml:space="preserve">
-    <value>Mantiene tu versión 1 día después de cada actualización de Roblox para que se corrijan los primeros errores, y luego se actualiza sola. Una instalación ausente o dañada siempre se actualiza al momento</value>
+    <value>Qué hace: espera 1 día después de cada actualización de Roblox para que se corrijan los primeros errores, y luego se actualiza sola. Úsalo si: prefieres evitar fallos de las versiones recién salidas. Cuidado: una instalación ausente o dañada siempre se actualiza al momento.</value>
   </data>
   <data name="Ui.Channel.EfficiencyMode" xml:space="preserve">
     <value>Modo de eficiencia</value>
@@ -4675,7 +4675,7 @@ Roblox se descargará cuando lo inicies por primera vez a través de Zerostrap. 
     <value>Canales</value>
   </data>
   <data name="Ui.Channel.EnterDeploymentChannelNameInvalidChannels" xml:space="preserve">
-    <value>Introduce el nombre del canal de despliegue. ¡Los canales no válidos provocarán los errores 403 404!</value>
+    <value>Qué hace: define el canal de despliegue de Roblox. Cuidado: los canales que no existen dan los errores 403 y 404, y cambiar de canal borra la versión descargada. Si dudas, usa production.</value>
   </data>
   <data name="Ui.Channel.EnterDeploymentChannelEGProduction" xml:space="preserve">
     <value>Introduce el canal de despliegue (p. ej., production, zlive, live)</value>
@@ -4945,7 +4945,7 @@ Roblox se descargará cuando lo inicies por primera vez a través de Zerostrap. 
     <value>Bloquear el archivo de ajustes</value>
   </data>
   <data name="Ui.Gbs.MarksTheRobloxSettingsFileRead" xml:space="preserve">
-    <value>Marca el archivo de ajustes de Roblox como de solo lectura para que Roblox no pueda sobrescribir tus cambios</value>
+    <value>Qué hace: pone el archivo de ajustes de Roblox en solo lectura para que Roblox no cambie tus ajustes sin avisar. Úsalo si: Roblox te cambia la calidad gráfica o los FPS por su cuenta. Cuidado: mientras esté activo, los cambios que hagas dentro del juego no se guardan; apágalo si un ajuste no se queda.</value>
   </data>
   <data name="Ui.Gbs.UITransparency" xml:space="preserve">
     <value>Transparencia de la interfaz</value>
@@ -5815,7 +5815,7 @@ Roblox se descargará cuando lo inicies por primera vez a través de Zerostrap. 
     <value>Modos de baja latencia</value>
   </data>
   <data name="Ui.Pages.ControlsHowManyFramesAreQueued" xml:space="preserve">
-    <value>Controla cuántos fotogramas se ponen en cola para reducir la latencia de entrada.</value>
+    <value>Qué hace: controla cuántos fotogramas prepara la CPU por adelantado. Menos fotogramas en cola dan menos retraso al mover el ratón. Cuidado: en equipos modestos, poner muy pocos puede causar tirones.</value>
   </data>
   <data name="Ui.Pages.CPLLowLatencyMode" xml:space="preserve">
     <value>Modo de baja latencia CPL</value>
@@ -5824,7 +5824,7 @@ Roblox se descargará cuando lo inicies por primera vez a través de Zerostrap. 
     <value>Modo de baja latencia FRL</value>
   </data>
   <data name="Ui.Pages.DriverLevelLowLatencyControlUsing" xml:space="preserve">
-    <value>Control de baja latencia a nivel de controlador con la lógica del limitador de fotogramas.</value>
+    <value>Qué hace: reduce el retraso entre tu acción y lo que ves, usando el limitador de FPS del controlador. Úsalo si: notas el control lento y tu tarjeta lo permite. Cuidado: si notas tirones, apágalo.</value>
   </data>
   <data name="Ui.Pages.HardwareAndDriverOverrides" xml:space="preserve">
     <value>Anulaciones de hardware y controlador</value>
@@ -5836,7 +5836,7 @@ Roblox se descargará cuando lo inicies por primera vez a través de Zerostrap. 
     <value>Resizable BAR</value>
   </data>
   <data name="Ui.Pages.AllowsTheCPUToAccessThe" xml:space="preserve">
-    <value>Permite a la CPU acceder a toda la memoria de la GPU en sistemas compatibles.</value>
+    <value>Qué hace: permite que la CPU use toda la memoria de la tarjeta gráfica. Úsalo si: tu equipo lo soporta. Cuidado: en equipos no compatibles no hace nada.</value>
   </data>
   <data name="Ui.Pages.SILKSmoothness" xml:space="preserve">
     <value>Suavidad SILK</value>
@@ -6043,10 +6043,10 @@ Roblox se descargará cuando lo inicies por primera vez a través de Zerostrap. 
     <value>Desactivarlo todo</value>
   </data>
   <data name="Ui.Misc2.ASimpleYetAdvancedBloxstrapFork" xml:space="preserve">
-    <value>Un fork de Bloxstrap sencillo pero avanzado.</value>
+    <value>Un iniciador de Roblox sencillo pero avanzado, con guía en cada ajuste. Basado en Voidstrap y Bloxstrap.</value>
   </data>
   <data name="Ui.Misc2.ThankYouErik" xml:space="preserve">
-    <value>Gracias, Erik</value>
+    <value>¡Hola, soy Zero!</value>
   </data>
   <data name="Ui.Misc2.MainContributors" xml:space="preserve">
     <value>Colaboradores principales</value>
@@ -7443,7 +7443,7 @@ Error: {0}</value>
     <value>OpenGL</value>
   </data>
   <data name="Enums.FlagPresets.RenderingMode.Vulkan" xml:space="preserve">
-    <value>vulcano</value>
+    <value>Vulkan</value>
   </data>
   <data name="Common.VersionGuid" xml:space="preserve">
     <value>Guía de versión</value>
@@ -8596,10 +8596,10 @@ Se descargan {0} MB. Si lo rechazas, se usa la estimación integrada. Puedes cam
     <value>Error al publicar: {0}</value>
   </data>
   <data name="Ui.Misc2.MusashiQuote" xml:space="preserve">
-    <value>«Controlar tus celos te hace ver que la luz de otra persona no apaga la tuya».</value>
+    <value>Lee qué hace cada ajuste antes de moverlo: así juegas mejor y sin sorpresas.</value>
   </data>
   <data name="Ui.Misc2.MusashiQuoteAuthor" xml:space="preserve">
-    <value>Miyamoto Musashi</value>
+    <value>Zerostrap</value>
   </data>
   <data name="Ui.ModGen.SwapIcons" xml:space="preserve">
     <value>Cambiar iconos</value>
@@ -9939,7 +9939,7 @@ Zerostrap bloquea programas, otras carpetas y tu inicio de sesión de Roblox, pe
     <value>Muestra cuántos jugadores hay en tu servidor en tu perfil de Discord.</value>
   </data>
   <data name="Menu.Mods.Managed.Description" xml:space="preserve">
-    <value>Sustituye texturas, sonidos, modelos y otros archivos del juego por los tuyos.</value>
+    <value>Qué hace: sustituye texturas, sonidos, modelos y otros archivos del juego por los tuyos. Cuidado: los mods cambian archivos de Roblox; usa solo mods de fuentes que conozcas y, si algo falla, desactívalos primero para descartar que sean la causa.</value>
   </data>
   <data name="Menu.Mods.Managed.ImportZip" xml:space="preserve">
     <value>Importar ZIP</value>

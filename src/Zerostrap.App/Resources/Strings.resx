@@ -820,7 +820,7 @@ Would you like to upgrade your currently installed version?</value>
     <value>Special Thanks</value>
   </data>
   <data name="Menu.About.Description" xml:space="preserve">
-    <value>A Bloxstrap Fork.</value>
+    <value>Zerostrap explains what each setting does before you move it, so you play better without breaking anything. Based on Voidstrap and Bloxstrap; open source and not affiliated with Roblox.</value>
   </data>
   <data name="Menu.About.DiscordServer" xml:space="preserve">
     <value>Discord server</value>
@@ -923,7 +923,7 @@ Would you like to upgrade your currently installed version?</value>
     <value>Configure what Zerostrap should do when launching Roblox.</value>
   </data>
   <data name="Menu.Behaviour.ForceRobloxReinstall.Description" xml:space="preserve">
-    <value>Roblox will be installed fresh on next launch.</value>
+    <value>What it does: next time you open Roblox it installs it from scratch. Use it if: Roblox crashes or closes on its own and nothing else fixes it. Careful: it will take longer to open that time.</value>
   </data>
   <data name="Menu.Behaviour.ForceRobloxReinstall.Title" xml:space="preserve">
     <value>Force Roblox reinstallation</value>
@@ -1025,13 +1025,13 @@ Do NOT use this to import large "flag lists" made by other people that promise t
     <value>Preferred escape menu version</value>
   </data>
   <data name="Menu.FastFlags.Presets.FixDisplayScaling.Description" xml:space="preserve">
-    <value>Roblox reduces your rendering quality depending on how your display is scaled in Windows.</value>
+    <value>What it does: stops Roblox from lowering render quality because of Windows display scaling. Use it if: you use scaling (125%, 150%) and the game looks blurry. Careful: it can lower FPS on modest PCs.</value>
   </data>
   <data name="Menu.FastFlags.Presets.FixDisplayScaling.Title" xml:space="preserve">
     <value>Preserve rendering quality with display scaling</value>
   </data>
   <data name="Menu.FastFlags.Presets.FPSLimit.Description" xml:space="preserve">
-    <value>Set to 0 for defaults if you want to use Roblox's native framerate unlocker.</value>
+    <value>What it does: sets an FPS limit. Set it to 0 if you want to use Roblox's own framerate unlocker. Tip: a limit your PC can hold (60, for example) gives steadier FPS than leaving it uncapped.</value>
   </data>
   <data name="Menu.FastFlags.Presets.FPSLimit.Title" xml:space="preserve">
     <value>Framerate limit</value>
@@ -1751,7 +1751,7 @@ Please close any applications that may be using Roblox's files, and relaunch.</v
     <value>Channel</value>
   </data>
   <data name="Menu.ChannelChanger.Description" xml:space="preserve">
-    <value>Choose deployment channel. Don't change unless you know what you're doing.</value>
+    <value>What it does: chooses which Roblox channel the game is installed from. Careful: this is for advanced users; a channel that does not exist causes errors. If you are not sure, leave it on production.</value>
   </data>
   <data name="Common.Version" xml:space="preserve">
     <value>Version</value>
@@ -1778,13 +1778,13 @@ Please close any applications that may be using Roblox's files, and relaunch.</v
     <value>Disable Roblox telemetry</value>
   </data>
   <data name="Menu.FastFlags.Presets.Telemetry.Description" xml:space="preserve">
-    <value>Note this disables only some of the Roblox telemetry.</value>
+    <value>What it does: turns off part of Roblox's telemetry (usage data it sends). Careful: it only disables part of it, not all.</value>
   </data>
   <data name="Menu.FastFlags.Presets.Preload.Title" xml:space="preserve">
     <value>Preload</value>
   </data>
   <data name="Menu.FastFlags.Presets.Preload.Description" xml:space="preserve">
-    <value>Preloads Most Textures and Fonts (Warning: May Increase Loading Time!)</value>
+    <value>What it does: preloads most textures and fonts. Use it if: you have spare RAM and want less texture loading while you play. Careful: it can increase loading time and is not a good idea with low RAM.</value>
   </data>
   <data name="Menu.FastFlags.Presets.Layered.Title" xml:space="preserve">
     <value>Layered clothing</value>
@@ -2233,7 +2233,7 @@ Type the exact phrase shown below to accept these restrictions and continue.</va
     <value>MTU</value>
   </data>
   <data name="Mtu.Description" xml:space="preserve">
-    <value>Limits packet size for all apps, including Roblox. Requires admin access and persists after restart. May not improve ping.</value>
+    <value>What it does: limits the size of network packets for all apps, including Roblox. Requires admin access and persists after restart. Careful: it may not improve ping, and a wrong value can cause connection problems; if your internet works fine, leave it alone.</value>
   </data>
   <data name="Mtu.Adapter" xml:space="preserve">
     <value>Select a network adapter and IP version</value>
@@ -3798,7 +3798,7 @@ What would you like to do?</value>
     <value>Max</value>
   </data>
   <data name="Ui.FastFlags.ConfigureTheRenderingApiForRoblox" xml:space="preserve">
-    <value>Configure the rendering api for Roblox. Press Alt Enter when going to Fullscreen if using Direct3D. Setting to Vulkan may cause some bugs!.</value>
+    <value>What it does: chooses the graphics technology Roblox draws with (Direct3D, Vulkan, OpenGL). Use it if: Roblox looks wrong or crashes with the current option. Careful: Vulkan can cause bugs, and with Direct3D press Alt+Enter when going fullscreen. If in doubt, keep the default.</value>
   </data>
   <data name="Ui.FastFlags.RenderingMode" xml:space="preserve">
     <value>Rendering Mode</value>
@@ -3963,7 +3963,7 @@ What would you like to do?</value>
     <value>Clean Roblox cache</value>
   </data>
   <data name="Ui.Bootstrapper.DeletesAllFilesInRobloxS" xml:space="preserve">
-    <value>Deletes all files in Roblox's cache directories to free up disk space. Games will temporarily load slower after this!</value>
+    <value>What it does: deletes Roblox's cache files to free disk space. Use it if: you are low on space or something looks wrong because of damaged files. Careful: games will load slower the first time after cleaning.</value>
   </data>
   <data name="Ui.Bootstrapper.Clean" xml:space="preserve">
     <value>Clean</value>
@@ -3981,7 +3981,7 @@ What would you like to do?</value>
     <value>Trim memory when Roblox is unfocused</value>
   </data>
   <data name="Ui.Bootstrapper.AfterRobloxRemainsUnfocusedUnusedWorking" xml:space="preserve">
-    <value>After Roblox remains unfocused, unused working set is released. It does not trim memory while you are playing.</value>
+    <value>What it does: when Roblox has been out of focus for a while, it frees the memory it is not using. Use it if: you have low RAM and leave Roblox open in the background. Careful: it frees nothing while you play, so it does not change your FPS.</value>
   </data>
   <data name="Ui.Bootstrapper.PrioritizeRobloxWhileFocused" xml:space="preserve">
     <value>Prioritize Roblox while focused</value>
@@ -4227,7 +4227,7 @@ What would you like to do?</value>
     <value>Telemetry blocker</value>
   </data>
   <data name="Ui.Integrations.BlockRobloxTelemetryAdministratorAccessIs" xml:space="preserve">
-    <value>Block Roblox telemetry. Administrator access is needed once.</value>
+    <value>What it does: blocks Roblox telemetry (usage data the game sends). Needs admin access once. Careful: it changes a Windows setting; if you have connection problems afterwards, turn it off.</value>
   </data>
   <data name="Ui.Integrations.FPSUnlocker" xml:space="preserve">
     <value>FPS unlocker</value>
@@ -4338,13 +4338,13 @@ What would you like to do?</value>
     <value>Include pre release versions</value>
   </data>
   <data name="Ui.Channel.UpdatesToTestBuildsAsSoon" xml:space="preserve">
-    <value>Updates to test builds as soon as they are published. These are less tested than normal releases and can break, so leave this off unless you want early builds.</value>
+    <value>What it does: installs Roblox test builds as soon as they are published. Use it if: you want new features before everyone else. Careful: they are less tested and can break. If you just want to play, leave it off.</value>
   </data>
   <data name="Ui.Channel.LaunchRobloxWithoutZerostrap" xml:space="preserve">
     <value>Launch Roblox without Zerostrap</value>
   </data>
   <data name="Ui.Channel.JoiningAGameFromYourBrowser" xml:space="preserve">
-    <value>Joining a game from your browser opens Roblox directly, and launching from Zerostrap closes it once Roblox starts. Overlays and every other in game Zerostrap feature stop working.</value>
+    <value>What it does: Roblox opens straight from your browser, and if you launch from Zerostrap it closes as soon as Roblox starts. Use it if: your PC is very modest and you want Zerostrap to use as little as possible. Careful: while it is on, overlays and the other in-game Zerostrap features stop working.</value>
   </data>
   <data name="Ui.Channel.DisplayAndResolution" xml:space="preserve">
     <value>Display and Resolution</value>
@@ -4374,7 +4374,7 @@ What would you like to do?</value>
     <value>Hardware acceleration</value>
   </data>
   <data name="Ui.Channel.UsesTheGPUToRenderZerostrap" xml:space="preserve">
-    <value>Uses the GPU to render Zerostrap. Turn this off for compatibility or lower video memory usage.</value>
+    <value>What it does: uses the GPU to draw the Zerostrap window. Use it if: you want a smoother interface. Careful: turn it off if the window looks wrong or crashes, or to use less video memory.</value>
   </data>
   <data name="Ui.Channel.DisplaysZerostrapsDiscordRPC" xml:space="preserve">
     <value>Displays Zerostraps discord RPC.</value>
@@ -4425,13 +4425,13 @@ What would you like to do?</value>
     <value>Compress Roblox installs</value>
   </data>
   <data name="Ui.Channel.PacksRobloxIntoACompressedArchive" xml:space="preserve">
-    <value>Packs Roblox into a compressed archive while they are closed, about 40% smaller on disk. Only the one you launch is unpacked first, which takes a second or two.</value>
+    <value>What it does: stores Roblox compressed while it is closed, about 40% smaller on disk. Use it if: your disk is almost full. Careful: when you launch Roblox, the version you start is unpacked first, which takes a second or two.</value>
   </data>
   <data name="Ui.Channel.AllocatedMemory" xml:space="preserve">
     <value>Allocated Memory</value>
   </data>
   <data name="Ui.Channel.HowMuchMemoryRobloxIsAllowed" xml:space="preserve">
-    <value>How much memory Roblox is allowed to use</value>
+    <value>What it does: limits how much RAM Roblox can use. Use it if: your PC has little RAM and you want to stop it from filling up. Careful: if you set it too low, Roblox can stutter or close; always leave memory free for Windows.</value>
   </data>
   <data name="Ui.Channel.GameUpdateDelivery" xml:space="preserve">
     <value>Game Update Delivery</value>
@@ -4449,13 +4449,13 @@ What would you like to do?</value>
     <value>Early (Opt In)</value>
   </data>
   <data name="Ui.Channel.ChecksRobloxSOwnVersionServer" xml:space="preserve">
-    <value>Checks Roblox's own version server first, so a new update is picked up the moment it goes live instead of waiting for the cached copy</value>
+    <value>What it does: checks Roblox's own version server first, so a new update is detected as soon as it is out instead of waiting for the cached copy. Use it if: you want Roblox always up to date. Careful: you get new versions before their first bugs are fixed.</value>
   </data>
   <data name="Ui.Channel.LateOptOut" xml:space="preserve">
     <value>Late (Opt Out)</value>
   </data>
   <data name="Ui.Channel.KeepsTheVersionYouHaveFor" xml:space="preserve">
-    <value>Keeps the version you have for 1 day after each Roblox update so early bugs get fixed first, then updates on its own. A missing or broken install always updates right away</value>
+    <value>What it does: waits 1 day after each Roblox update so the first bugs get fixed, then updates on its own. Use it if: you prefer to avoid problems in brand-new versions. Careful: a missing or broken install always updates right away.</value>
   </data>
   <data name="Ui.Channel.EfficiencyMode" xml:space="preserve">
     <value>Efficiency mode</value>
@@ -4473,7 +4473,7 @@ What would you like to do?</value>
     <value>Channels</value>
   </data>
   <data name="Ui.Channel.EnterDeploymentChannelNameInvalidChannels" xml:space="preserve">
-    <value>Enter deployment channel name. Invalid channels will cause 403 404 error!</value>
+    <value>What it does: sets the Roblox deployment channel. Careful: channels that do not exist cause 403 and 404 errors, and changing channel clears the downloaded version. If in doubt, use production.</value>
   </data>
   <data name="Ui.Channel.EnterDeploymentChannelEGProduction" xml:space="preserve">
     <value>Enter deployment channel (e.g., production, zlive, live)</value>
@@ -4743,7 +4743,7 @@ What would you like to do?</value>
     <value>Lock settings file</value>
   </data>
   <data name="Ui.Gbs.MarksTheRobloxSettingsFileRead" xml:space="preserve">
-    <value>Marks the Roblox settings file read only so Roblox cannot overwrite your changes</value>
+    <value>What it does: makes the Roblox settings file read-only so Roblox cannot change your settings without telling you. Use it if: Roblox changes your graphics quality or FPS on its own. Careful: while it is on, changes you make inside the game are not saved; turn it off if a setting will not stick.</value>
   </data>
   <data name="Ui.Gbs.UITransparency" xml:space="preserve">
     <value>UI Transparency</value>
@@ -5715,7 +5715,7 @@ What would you like to do?</value>
     <value>Low Latency Modes</value>
   </data>
   <data name="Ui.Pages.ControlsHowManyFramesAreQueued" xml:space="preserve">
-    <value>Controls how many frames are queued to reduce input latency.</value>
+    <value>What it does: controls how many frames the CPU prepares ahead of time. Fewer queued frames mean less input delay. Careful: on modest PCs, a very low value can cause stutter.</value>
   </data>
   <data name="Ui.Pages.CPLLowLatencyMode" xml:space="preserve">
     <value>CPL Low Latency Mode</value>
@@ -5724,7 +5724,7 @@ What would you like to do?</value>
     <value>FRL Low Latency Mode</value>
   </data>
   <data name="Ui.Pages.DriverLevelLowLatencyControlUsing" xml:space="preserve">
-    <value>Driver level low latency control using Frame Rate Limiter logic.</value>
+    <value>What it does: reduces the delay between your input and what you see, using the driver's frame rate limiter. Use it if: controls feel slow and your card supports it. Careful: if you get stutter, turn it off.</value>
   </data>
   <data name="Ui.Pages.HardwareAndDriverOverrides" xml:space="preserve">
     <value>Hardware and Driver Overrides</value>
@@ -5736,7 +5736,7 @@ What would you like to do?</value>
     <value>Resizable BAR</value>
   </data>
   <data name="Ui.Pages.AllowsTheCPUToAccessThe" xml:space="preserve">
-    <value>Allows the CPU to access the full GPU memory range on supported systems.</value>
+    <value>What it does: lets the CPU use the full memory of the graphics card. Use it if: your system supports it. Careful: on unsupported systems it does nothing.</value>
   </data>
   <data name="Ui.Pages.SILKSmoothness" xml:space="preserve">
     <value>SILK Smoothness</value>
@@ -5943,10 +5943,10 @@ What would you like to do?</value>
     <value>Turn everything off</value>
   </data>
   <data name="Ui.Misc2.ASimpleYetAdvancedBloxstrapFork" xml:space="preserve">
-    <value>A simple yet advanced Bloxstrap fork.</value>
+    <value>A simple yet advanced Roblox launcher, with a guide for every setting. Based on Voidstrap and Bloxstrap.</value>
   </data>
   <data name="Ui.Misc2.ThankYouErik" xml:space="preserve">
-    <value>Thank you, Erik</value>
+    <value>Hi, I'm Zero!</value>
   </data>
   <data name="Ui.Misc2.MainContributors" xml:space="preserve">
     <value>Main Contributors</value>
@@ -8343,10 +8343,10 @@ It downloads {0} MB. If you decline, the built in estimate is used. You can chan
     <value>Publishing failed: {0}</value>
   </data>
   <data name="Ui.Misc2.MusashiQuote" xml:space="preserve">
-    <value>“Controlling your jealousy makes you realize that someone else’s light doesn’t dim yours.”</value>
+    <value>Read what each setting does before you move it: better play, no surprises.</value>
   </data>
   <data name="Ui.Misc2.MusashiQuoteAuthor" xml:space="preserve">
-    <value>Miyamoto Musashi</value>
+    <value>Zerostrap</value>
   </data>
   <data name="Ui.ModGen.SwapIcons" xml:space="preserve">
     <value>Swap icons</value>
@@ -9632,7 +9632,7 @@ Allow it?</value>
     <value>Shows how many players are in your server on your Discord profile.</value>
   </data>
   <data name="Menu.Mods.Managed.Description" xml:space="preserve">
-    <value>Replace textures, sounds, models and other game files with your own.</value>
+    <value>What it does: replaces textures, sounds, models and other game files with your own. Careful: mods change Roblox files; only use mods from sources you know, and if something breaks, turn them off first to rule them out.</value>
   </data>
   <data name="Menu.Mods.Managed.ImportZip" xml:space="preserve">
     <value>Import ZIP</value>

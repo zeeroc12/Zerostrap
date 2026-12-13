@@ -423,15 +423,104 @@ public partial class FastFlagsPage : UiPage
         e.Handled = !uint.TryParse(e.Text, out var _);
     }
 
+    private static void TranslateComboBoxItems(DependencyObject parent)
+    {
+        foreach (object child in LogicalTreeHelper.GetChildren(parent))
+        {
+            if (child is ComboBoxItem item && item.Content is string text)
+            {
+                item.Content = Zerostrap.Utility.Tr.T(text);
+            }
+            if (child is DependencyObject dependencyChild)
+            {
+                TranslateComboBoxItems(dependencyChild);
+            }
+        }
+    }
+
     private void LocalizeProfileControls()
     {
         ProfileBalancedItem.Content = Zerostrap.Utility.Tr.T("Medium (recommended)");
         ProfilePerformanceItem.Content = Zerostrap.Utility.Tr.T("Low (best performance)");
         ProfileQualityItem.Content = Zerostrap.Utility.Tr.T("High (best quality)");
         FpsKeepItem.Content = Zerostrap.Utility.Tr.T("Keep my FPS limit");
+        UltraLightButton.Content = Zerostrap.Utility.Tr.T("Ultra-light mode");
+        LowEndButton.Content = Zerostrap.Utility.Tr.T("Low-end PC mode");
+        ObjectsGroupTitle.Text = Zerostrap.Utility.Tr.T("Particles, studs and shading");
+        ObjectsGroupSub.Text = Zerostrap.Utility.Tr.T("How particles, studs and flat surfaces look");
+        WaterGroupTitle.Text = Zerostrap.Utility.Tr.T("Water");
+        WaterGroupSub.Text = Zerostrap.Utility.Tr.T("Waves and water animation");
+        TerrainGroupTitle.Text = Zerostrap.Utility.Tr.T("Terrain");
+        TerrainGroupSub.Text = Zerostrap.Utility.Tr.T("Ground textures");
+        TranslateComboBoxItems(this);
+        UltraLightHelpText.Text = Zerostrap.Utility.Tr.T(
+            "Ultra-light mode turns off optional extras that run while you play (Discord status, activity tracking, overlays and game join notifications) so Zerostrap and Roblox use as little as possible. You can turn each one back on later in Integrations."
+        );
         ProfileHelpText.Text = Zerostrap.Utility.Tr.T(
             "Pick a mode and press Apply. Low gives you the most FPS and the least lag, Medium balances looks and speed (default), High favors quality. Roblox only accepts a short list of official flags, so each mode also sets the in-game graphics quality for you. You can change everything later."
         );
+    }
+
+    private void LowEndButton_Click(object sender, RoutedEventArgs e)
+    {
+        MessageBoxResult answer = Frontend.ShowMessageBox(
+            Zerostrap.Utility.LowEndProfile.ConfirmText(),
+            MessageBoxImage.Question,
+            MessageBoxButton.YesNo,
+            MessageBoxResult.No
+        );
+        if (answer != MessageBoxResult.Yes)
+            return;
+
+        try
+        {
+            Zerostrap.Utility.LowEndProfile.Apply();
+            Frontend.ShowMessageBox(Zerostrap.Utility.LowEndProfile.DoneText(), MessageBoxImage.Asterisk);
+        }
+        catch (Exception ex)
+        {
+            App.Logger.WriteException("FastFlagsPage::LowEnd", ex);
+            Frontend.ShowMessageBox(Zerostrap.Utility.Tr.T("The recommended flags could not be applied: ") + ex.Message, MessageBoxImage.Hand);
+        }
+    }
+
+    private void UltraLightButton_Click(object sender, RoutedEventArgs e)
+    {
+        MessageBoxResult answer = Frontend.ShowMessageBox(
+            Zerostrap.Utility.Tr.T(
+                "Turn on ultra-light mode?\n\nThese extras will be turned off:\n•  Discord Rich Presence\n•  Activity tracking (game history, server location, Smart Join)\n•  Overlays: crosshair, keystrokes, music island and server details\n•  Game join notifications\n•  Windows efficiency mode for Roblox\n\nYour mods, FastFlags and graphics settings stay as they are."
+            ),
+            MessageBoxImage.Question,
+            MessageBoxButton.YesNo,
+            MessageBoxResult.No
+        );
+        if (answer != MessageBoxResult.Yes)
+            return;
+
+        try
+        {
+            App.Settings.Prop.UseDiscordRichPresence = false;
+            App.Settings.Prop.EnableActivityTracking = false;
+            App.Settings.Prop.ShowServerDetails = false;
+            App.Settings.Prop.ServerDetailsInOverlay = false;
+            App.Settings.Prop.FrameGenOverlayShow = false;
+            App.Settings.Prop.Crosshair = false;
+            App.Settings.Prop.KeystrokesOverlayEnabled = false;
+            App.Settings.Prop.MusicIslandOverlay = false;
+            App.Settings.Prop.OverlayBrowserKeepRunning = false;
+            App.Settings.Prop.NotifyGameJoins = false;
+            App.Settings.Prop.RobloxEfficiencyMode = false;
+            App.Settings.Save();
+            Frontend.ShowMessageBox(
+                Zerostrap.Utility.Tr.T("Ultra-light mode is on. Close and reopen the settings window to see every switch updated."),
+                MessageBoxImage.Asterisk
+            );
+        }
+        catch (Exception ex)
+        {
+            App.Logger.WriteException("FastFlagsPage::UltraLight", ex);
+            Frontend.ShowMessageBox(Zerostrap.Utility.Tr.T("The recommended flags could not be applied: ") + ex.Message, MessageBoxImage.Hand);
+        }
     }
 
     private void CheckSystemButton_Click(object sender, RoutedEventArgs e)
