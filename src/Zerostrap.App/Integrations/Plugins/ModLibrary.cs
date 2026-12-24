@@ -480,6 +480,8 @@ public static partial class ModLibrary
         _takedownTimer = null;
     }
 
+    private static bool _takedownWarningLogged;
+
     private static async Task CheckTakedownsAsync()
     {
         try
@@ -488,7 +490,11 @@ public static partial class ModLibrary
         }
         catch (Exception ex)
         {
-            App.Logger.WriteLine(LogIdent, "Takedown check skipped: " + ex.Message);
+            if (!_takedownWarningLogged)
+            {
+                _takedownWarningLogged = true;
+                App.Logger.WriteLine(LogIdent, "Takedown check skipped (shown once per session): " + ex.Message);
+            }
         }
     }
 

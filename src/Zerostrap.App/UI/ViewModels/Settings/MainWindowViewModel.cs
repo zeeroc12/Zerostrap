@@ -180,9 +180,10 @@ public class MainWindowViewModel : NotifyPropertyChangedViewModel
     {
         try
         {
-            App.Settings.SaveDeferred();
+            App.Settings.Save();
             App.State.Save();
-            App.FastFlags.SaveDeferred();
+            App.FastFlags.Save();
+            App.Logger.WriteLine("MainWindowViewModel::SaveSettings", "Settings, state and FastFlags were written to disk");
         }
         catch (Exception ex)
         {

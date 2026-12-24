@@ -61,6 +61,7 @@ internal static class LowEndProfile
         settings.ReduceMemoryOutOfFocus = true;
         settings.WindowBackdrop = BackdropType.None;
         App.Settings.Save();
-        App.Logger.WriteLine("LowEndProfile::Apply", "Low-end PC profile applied");
+        bool verified = App.GlobalSettings.GetInt("SavedQualityLevel", -1) == 1 && App.GlobalSettings.GetInt("FramerateCap", -1) == 30;
+        App.Logger.WriteLine("LowEndProfile::Apply", "Low-end PC profile applied; Roblox settings " + (verified ? "verified" : "NOT verified (open Roblox once and apply again)"));
     }
 }

@@ -438,6 +438,19 @@ public partial class FastFlagsPage : UiPage
         }
     }
 
+    private void RefreshBindings()
+    {
+        try
+        {
+            if (DataContext is FastFlagsViewModel viewModel)
+                viewModel.OnPropertyChanged(string.Empty);
+        }
+        catch (Exception ex)
+        {
+            App.Logger.WriteException("FastFlagsPage::RefreshBindings", ex);
+        }
+    }
+
     private void LocalizeProfileControls()
     {
         ProfileBalancedItem.Content = Zerostrap.Utility.Tr.T("Medium (recommended)");
@@ -475,6 +488,7 @@ public partial class FastFlagsPage : UiPage
         try
         {
             Zerostrap.Utility.LowEndProfile.Apply();
+            RefreshBindings();
             Frontend.ShowMessageBox(Zerostrap.Utility.LowEndProfile.DoneText(), MessageBoxImage.Asterisk);
         }
         catch (Exception ex)
@@ -511,6 +525,8 @@ public partial class FastFlagsPage : UiPage
             App.Settings.Prop.NotifyGameJoins = false;
             App.Settings.Prop.RobloxEfficiencyMode = false;
             App.Settings.Save();
+            App.Logger.WriteLine("FastFlagsPage::UltraLight", "Ultra-light mode applied and saved");
+            RefreshBindings();
             Frontend.ShowMessageBox(
                 Zerostrap.Utility.Tr.T("Ultra-light mode is on. Close and reopen the settings window to see every switch updated."),
                 MessageBoxImage.Asterisk
@@ -601,6 +617,19 @@ public partial class FastFlagsPage : UiPage
         {
             App.GlobalSettings.Save();
         }
+
+        int verifiedFlags = 0;
+        foreach (KeyValuePair<string, string> flag in flags)
+        {
+            if (RobloxFastFlagAllowlist.IsAllowed(flag.Key) && string.Equals(App.FastFlags.GetValue(flag.Key), flag.Value, StringComparison.Ordinal))
+                verifiedFlags++;
+        }
+        bool qualityVerified = App.GlobalSettings.GetInt("SavedQualityLevel", -1) == qualityLevel;
+        App.Logger.WriteLine(
+            "FastFlagsPage::ApplyRecommended",
+            "Profile " + profile + ": " + appliedFlags + " flags written, " + verifiedFlags + " verified; quality level " + qualityLevel + (qualityVerified ? " verified" : " NOT verified") + "; FPS cap " + (fpsCap > 0 ? fpsCap.ToString() : "unchanged")
+        );
+        RefreshBindings();
 
         string modeName = profile switch
         {
